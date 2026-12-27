@@ -1,0 +1,66 @@
+[
+  {
+    "number": 1,
+    "text": "Computability theory\n(CS 6111)\nComputer Science Premaster\nBy\nMansoura University\nFaculty of Computer and Information\nDepartment of Computer Science\nFirst Semester 2020-2021"
+  },
+  {
+    "number": 2,
+    "text": "9\nReducibility and degrees"
+  },
+  {
+    "number": 3,
+    "text": "Many-one reducibility\nThe set A is many-one reducible (abbreviated m-reducible) to the set B if there is a total computable function f such that for all x\n    x ∈ A iff    f(x) ∈ B.\nWe shall write this A ≤m B\n\nExample : In chapter VI we showed that K is m-reducible to each of the following sets:\n{x: φx = 0}\n{x: c ∈ Wx}"
+  },
+  {
+    "number": 4,
+    "text": "Theorem"
+  },
+  {
+    "number": 5,
+    "text": "many-one equivalent\nThe sets A and B are many-one equivalent (abbreviated m-equivalent)\n   if A ≤m B and B ≤m A. We write this A ≡m B.\n\nMany-one equivalent satisfies :\nReflexivity (A ≡m A)\nSymmetry (if A ≡m B,   then B ≡m A)\nTransitivity (if A ≡m B and B ≡m C ,   then A ≡m C)"
+  },
+  {
+    "number": 6,
+    "text": "m-degree\nAn m-degree is an equivalence class of sets under the relation ≡m; i.e. it is any class of sets of the form dm(A) for some set A.\n\nLet a, b be m-degrees.\na ≤m b if there are A ∈ a and B ∈ b such that A ≤m B,\na <m b if a ≤m b but a ≠b.\n\nThe relation <m is a partial ordering of m-degrees"
+  },
+  {
+    "number": 7,
+    "text": "Theorem"
+  },
+  {
+    "number": 8,
+    "text": "Theorem\nThis structure is known as an upper semi-lattice"
+  },
+  {
+    "number": 9,
+    "text": "m-complete\nA set is m-complete if it is r.e. and any r.e. set is m-reducible to it\n\nK is m-complete\n\nAny m-complete set is creative.\n\nCreative sets are m-complete.  (Myhill Theorem )"
+  },
+  {
+    "number": 10,
+    "text": "Unlimited Register Machine with Oracle (URMO)\nThe URMO is like the URM in all respects except that it can recognize a fifth kind of instruction O(n) for every n ≥ 1. \nThe instruction O(n) is called an oracle instruction.\nTo be able to obey oracle instructions the URMO must be linked to an oracle, which supplies values of some given function x on demand."
+  },
+  {
+    "number": 11,
+    "text": "Unlimited Register Machine with Oracle (URMO)"
+  },
+  {
+    "number": 12,
+    "text": "URMO-computable (relative computability)"
+  },
+  {
+    "number": 13,
+    "text": "Theorem"
+  },
+  {
+    "number": 14,
+    "text": "The relativised s-m-n theorem"
+  },
+  {
+    "number": 15,
+    "text": "Turing reducibility and Turing degrees"
+  },
+  {
+    "number": 16,
+    "text": "Theorem"
+  }
+]

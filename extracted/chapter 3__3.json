@@ -1,0 +1,46 @@
+[
+  {
+    "number": 1,
+    "text": "Computability theory\n(CS 6111)\nComputer Science Premaster\nBy"
+  },
+  {
+    "number": 2,
+    "text": "3\nOther approaches to computability"
+  },
+  {
+    "number": 3,
+    "text": "Definition of The Fundamental result\nAll proposals for a characteristics of the notion of the effective computability (\nURM, \nGödel-Kleene, \nTuring, \nPost and Markov and \nChurch’s thesis) \ngive rise to the same class of functions, class that we denoted C."
+  },
+  {
+    "number": 4,
+    "text": "Recursive Functions\nPartial recursive functions (Gödel-Kleene)\nThe class R  of partial recursive functions is the smallest class of partial functions that contains the basic functions 0, x+1, and projection is closed under the operations of substitution , recursion and minimalisation\n\nPrimitive recursive functions \nThe class PR  of primitive recursive functions is the smallest class of functions that contains the basic functions 0, x+1,  and projection is closed under the operations of substitution and recursion.\nprimitive recursive predicate is one whose characteristic function is primitive recursive"
+  },
+  {
+    "number": 5,
+    "text": "Turing-computability\nTuring machine\nTuring machine M is s finite device, which performs operations on a tape. This tape is infinite in both directions and id divided into single squares along its length.\nM is capable of three kinds of simple operations on the tape.\nErase the symbol in the square being scanned and replace by another symbol from the alphabet of M.\nMove the reading head one square to the right of the being scanned square.\nMove the reading head one square to the left of the being scanned square."
+  },
+  {
+    "number": 6,
+    "text": "Turing machine example\na Turing machine (say M) whose action is to work from left to right along the tape. replacing alternate 1s by the symbol 0. M stops when it scans the first blank\n\n\n\nInput \n\n\n\n\nOutput :\nq1 0 R q1\n\tq1 1 0 q2\n\tq2 0 R q2\n\tq2 1 R q1"
+  },
+  {
+    "number": 7,
+    "text": "x+y is Turing- computable\nq1 1 B q1\n\tq1 B R q2\n\n\tq2 1 B q3\n\tq2 B R q2"
+  },
+  {
+    "number": 8,
+    "text": "Systems of Post and Markov\nPost and Markov systems based on String of symbols.\n\nThe basic idea of Post was that any\nmathematical or logic system is simply a set of rules specifying how to change one string of symbols (antecedent) into another set of symbols (consequent).\nThis idea is also valid with programs and expert systems where the initial string of symbols is the input data and the output string is some transformation of the input.\n\nSome Definitions\nΣ   = alphabet (finite set of symbols {a1, ……,ak}\nString (word) = any sequence of symbols from Σ \nΣ* = the set of all strings from Σ ({ai1, ……,ain})\nΛ  = the empty string"
+  },
+  {
+    "number": 9,
+    "text": "Example\nLet we have a post system with alphabet Σ ={a, b} , axioms Λ, a, b and productions"
+  },
+  {
+    "number": 10,
+    "text": "Post-computability\nPost-(canonical) system consists of \na finite alphabet \na finite subset A of  *, the axioms\na finite set Q of productions of the form \ng0S1g1S2….gm-1Smgm  h0Si1h1Si2….Sinhin\n\twhose fixed strings are in *\n\tWe say that system is Post-system over .\n\nPost-computability\n\tf: *   * is Post-computable if G(f) is Post-generable\n\nMarcov-computability\n\tLet f: *   *.\n\tThen f is Marcov-computable iff f is Post-computable"
+  },
+  {
+    "number": 11,
+    "text": "Church’s thesis\nThe intuitively and informally defined class of effectively computable partial functions coincides exactly with the      class of URM-computable functions."
+  }
+]

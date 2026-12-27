@@ -1,0 +1,46 @@
+[
+  {
+    "number": 1,
+    "text": "Computability theory  \n(CS 6111)\nComputer Science Premaster\nBy\nAssistant. Prof. Dr. Taher T. Hamza\nFaculty of Computer and Info, \nMansoura University\nAssistant. ProfDr.Mohamed A. El-dosuky\nFaculty of Computer and Info, \nMansoura University\n"
+  },
+  {
+    "number": 2,
+    "text": ""
+  },
+  {
+    "number": 3,
+    "text": "Definition of The Fundamental result\nAll proposals for a characteristics of the notion of the \neffective computability (\nURM, \nGödel-Kleene, \nTuring, \nPost and Markov and \nChurch’s thesis) \ngive rise to the same class of functions, class that we denoted \nC.\n"
+  },
+  {
+    "number": 4,
+    "text": "Recursive Functions\nPartial recursive functions (Gödel-Kleene)\nTheclass R  of partial recursive functions is the smallest \nclass of partial functions that contains the basic functions \n0, x+1, and projection is closed under the operations of \nsubstitution , recursion and minimalisation\nPrimitive recursive functions \nThe class PR  of primitive recursive functions is the \nsmallest class of functions that contains the basic \nfunctions 0, x+1,  and projection is closed under the \noperations of substitution and recursion.\nprimitive recursive predicate is one whose characteristic \nfunction is primitive recursive"
+  },
+  {
+    "number": 5,
+    "text": "Turing-computability\nTuring machine\nTuring machine Mis s finite device, which performs operations on a tape. This tape is \ninfinite in both directions and id divided into single squares along its length.\nM is capable of three kinds of simple operations on the tape.\n1.Erasethe symbol in the square being scanned and replace by another symbol from the \nalphabet of M.\n2.Movethe reading head one square to the rightof the being scanned square.\n3.Movethe reading head one square to the leftof the being scanned square.\n"
+  },
+  {
+    "number": 6,
+    "text": "Turing machine example\na Turing machine (say M) whose action is to work from \nleft to right along the tape. replacing alternate 1s by \nthe symbol 0. M stops when it scans the first blank\nInput \nOutput :\nq10R q1\nq11 0q2\nq20R q2\nq21 R q1"
+  },
+  {
+    "number": 7,
+    "text": "x+y is Turing-computable\nq11 B q1\nq1B R q2\nq21 B q3\nq2B R q2\n"
+  },
+  {
+    "number": 8,
+    "text": "Systems of Post and Markov\nPost and Markov systems based on String of symbols.\nThe basic idea of Post was that any\nmathematical or logic system is simply a set ofrules specifying how to change \none string ofsymbols (antecedent) into another set ofsymbols (consequent).\nThis idea is also valid with programs and expertsystems where the initial string \nof symbols is theinput data and the output string is sometransformation of the \ninput.\nSome Definitions\nΣ= alphabet (finite set of symbols {a1, ……,ak}\nString (word) = any sequence of symbols from Σ\nΣ* = the set of all strings from Σ({ai1, ……,ain})\nΛ= the empty string "
+  },
+  {
+    "number": 9,
+    "text": "Example\nLet we have a post system with alphabet Σ={a, b} , axioms Λ, a, \nb and productions  \n"
+  },
+  {
+    "number": 10,
+    "text": "Post-computability\nPost-(canonical) system consists of \n1. a finite alphabet \n2. a finite subset A of  *, the axioms\n3. a finite set Q of productions of the form \ng0S1g1S2….gm-1Smgmh0Si1h1Si2….Sinhin\nwhose fixed strings are in *\nWe say that system is Post-system over .\nPost-computability\nf: * * is Post-computable if G(f) is Post-generable\nMarcov-computability\nLet f: * *.\nThen f is Marcov-computable ifff is Post-computable"
+  },
+  {
+    "number": 11,
+    "text": "Church’s thesis\nThe intuitively and informally defined class of effectively \ncomputable partial functions coincides exactly with the      class \nof URM-computable functions. "
+  }
+]

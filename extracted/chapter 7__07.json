@@ -1,0 +1,54 @@
+[
+  {
+    "number": 1,
+    "text": "Computability theory  (CS 6111)\nComputer Science Premaster\nBy\nAssistant. Prof. Dr. Taher T. Hamza\nFaculty of Computer and Info, \nMansoura University\nAssistant. ProfDr.Mohamed A. El-dosuky\nFaculty of Computer and Info, \nMansoura University\nMansoura University\nFaculty of Computer and Information\nDepartment of Computer Science\nFirst Semester 2020-2021"
+  },
+  {
+    "number": 2,
+    "text": ""
+  },
+  {
+    "number": 3,
+    "text": "Given Predicate  M(x), set A ℕ, \nThe Set A={x: M(x) holds} \nThen set Ais called extentof M.\nLet A be subset of ℕ. The characteristic function of A is the Function\nCAgiven by:\nCA(x) =\nThen the set A is a recursive setif and only if \nCAis computable or equivalently its predicate “x A” is decidable \npredicate.\nRecursive Sets\n1  If  xA\n0If  xA"
+  },
+  {
+    "number": 4,
+    "text": "Set of even numbers (E)\nFirst find the characteristic function of the predicate “x is even” as:\nf(x) = \nHence set E is recursive set.\nExample\n1  If  Rm(x, 2) = 0\n0If  Rm(x, 2) ≠ 0"
+  },
+  {
+    "number": 5,
+    "text": "Recursively enumerable sets\nRecursively enumerable set: (non-empty recursive enumerable set) \nis a set that can be enumerated as A = {h(0), h(1), h(2), …..} where h is a \nrecursive (i.e. total computable) function. \nLet A be a subset of N. Then A is recursively enumerable set (r.e.) if the \nfunction fgiven by\nf(x) =\nis partially computable orthe predicate “x A” is partially decidable.\nExamble\nSet K={x : xWx}; then  K is r.eset\n1  If  xA\nUndefined If  x\nA"
+  },
+  {
+    "number": 6,
+    "text": "A set A N is diophantine if there is a \npolynomial p(x, y1, …, yn)  with integer \ncoefficients such that :\nx A iffy1… yn( p(x, y1, …, yn) = 0)\nDiophantine  set"
+  },
+  {
+    "number": 7,
+    "text": "Every recursively enumerable set is Diophantine. \nExplanation\nA set Sof integers is recursively enumerableprecisely if there is an \nalgorithm that behaves as follows: \nWhen given as input an integer n, if nis a member of S, then the \nalgorithm eventually halts; otherwise it runs forever. That is \nequivalent to saying there is an algorithm that runs forever and lists \nthe members of S. A set Sis Diophantineprecisely if there is some \npolynomial with integer coefficients f(n, x1, ..., xk) such that an \ninteger nis in Sif and only if there exist some integers x1, ..., xksuch \nthat f(n, x1, ..., xk) = 0.\nYuri Matiyasevich'stheorem"
+  },
+  {
+    "number": 8,
+    "text": "Rice-Shapiro theorem \nSuppose that A is a set of unary computable functions \nsuch that the set {x : xA} is r.e. ,\nThen for any computable function f ,\nf A iffthere is a finite function f with A "
+  },
+  {
+    "number": 9,
+    "text": "set Ais productive if there is a total computable function g such that \nwhenever WxA , then g(x) A \\Wx. The function g is called \na productive function for A (or witness to that fact that  A ≠ Wx). \nExamples:\nSet A = {x: x≠ 0}\nSet B = {x: c Wx}\nA\nWx            g(x)"
+  },
+  {
+    "number": 10,
+    "text": "Creative Sets\n set Ais creative if it is r.e. and if its complement A is productive.\nExamples:-\n Set A = {x: c Wx}"
+  },
+  {
+    "number": 11,
+    "text": "SimpleSets\n set A is simple if :-\n A is r.e.\n A is infinite . \n A contains no infinite r.e. subset . \n simple set is neither recursive nor creative .\n Theorem:\n There is a simple set "
+  },
+  {
+    "number": 12,
+    "text": "the set A is recursive iffA and its \ncomplement are r.e\nProof: \n"
+  },
+  {
+    "number": 13,
+    "text": "the set A is recursive iffA and its \ncomplement are r.e(cont.)\n"
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "number": 1,
+    "text": "Computability theory\n(CS 6111)\nComputer Science Premaster\nBy"
+  },
+  {
+    "number": 2,
+    "text": "1\nComputable Functions"
+  },
+  {
+    "number": 3,
+    "text": "Computability theory\nComputability theory: is that part of the theory of computation dealing with which problems are solvable by algorithms.\n\nTextbook : https://bit.ly/3nWCTqr"
+  },
+  {
+    "number": 4,
+    "text": "Algorithm\nAlgorithm (effective procedure): is mechanical rules, or method, or program for performing some math operations.\n\n\n\nAlgorithm is the procedure carried out by the black box to obtain the output from the input.\nEX: f(x,y) = x + y\nAlgorithm is the procedure that add the two number x, y.\nInput \t\t\t\tOutput\n\n\n                             Black Box"
+  },
+  {
+    "number": 5,
+    "text": "Unlimited Register Machine\nUnlimited Register machine (URM):\nIs a mathematical idealization of a computer.\nIt has an infinite number of registers labeled R1, R2,…. Which contains a natural number r1, r2,…\nIt has four instructions:\nZero instruction: Z(n), to change the contents of Rn to 0.\nSuccessor instruction: S(n) , to increase the contents of Rn by 1. \nTransfer instruction: T(m, n) , to replace the contents of Rn by the number rm contained in Rm.\nJump instruction: J(m, n, q) , the contents of Rn , Rm are compared and then:\nIf rm = rn , then URM proceeds to qth instruction in the program.\nIf m = n (r1 = r1) this called unconditional jump.\nIf rm ≠ rn , then URM proceeds to next instruction in the program."
+  },
+  {
+    "number": 6,
+    "text": "Unlimited Register Machine  -  Example\nConsider the following program P:\nI1: \tJ(1, 2, 6)\nI2:\tS(2)\nI3:\tS(3)\nI4:\tJ(1, 2, 6)\nI5:\tJ(1, 1, 2)\nI6:\tT(3, 1)\nInitial configuration is\n                R1            R2            R3            R4          R5  …."
+  },
+  {
+    "number": 7,
+    "text": "Example\nI1: \tJ(1, 2, 6)\nI2:\tS(2)\nI3:\tS(3)\nI4:\tJ(1, 2, 6)\nI5:\tJ(1, 1, 2)\nI6:\tT(3, 1)"
+  },
+  {
+    "number": 8,
+    "text": "Example\nI1: \tJ(1, 2, 6)\nI2:\tS(2)\nI3:\tS(3)\nI4:\tJ(1, 2, 6)\nI5:\tJ(1, 1, 2)\nI6:\tT(3, 1)"
+  },
+  {
+    "number": 9,
+    "text": "Example\nI1: \tJ(1, 2, 6)\nI2:\tS(2)\nI3:\tS(3)\nI4:\tJ(1, 2, 6)\nI5:\tJ(1, 1, 2)\nI6:\tT(3, 1)"
+  },
+  {
+    "number": 10,
+    "text": "URM-Computable functions\nLet f be a partial function from Nn to N.\na) Suppose that P is a program and let a1, a2, … , an, b  N.\ni) The computation P(a1, a2, … , an ) converges to b if \n\tP(a1, a2, … , an ) and in the final configuration b is in R1. We write this P(a1, a2, … , an) b .\n\nii) P URM-computes  f  if , for every\ta1, a2, … , an, b  \n\tP(a1, a2, … , an ) b if and only if  (a1, a2, … , an)  Dom(f) and f (a1, a2, … , an) = b. \nb) The function f is URM-computable if there is a program that URM-computes f .\n\nThe class of URM-computable functions is denoted by C and n-ary URM functions by C n."
+  },
+  {
+    "number": 11,
+    "text": "Show that the following function is URM-computable\nZ(2)\n\tJ(1, 2, 4)\n\tJ(1, 1, 5)\n\tS(2)\n\tT(2, 1)"
+  },
+  {
+    "number": 12,
+    "text": "Show that the following functions are URM-computable\nx+ y\nAnswer : Page 17 and 18\nAnswer : Page 20 and 21"
+  },
+  {
+    "number": 13,
+    "text": "Decidable predicates\nPredicate means relation or property (as x < y).\n\nThe predicate M(x) is decidable if there is a characteristic function CM(x) is computable.\nExample:\nSuppose that M(x1, x2, …,. xn) is n-ary predicate;\nThe characteristic function is \n                                   1     if M(x) holds,\nCM(x) =  \n                              0    if M(x) doesn’t hold."
+  },
+  {
+    "number": 14,
+    "text": "Show that the (x = 0) predicate is decidable\nThe characteristic function ca(x) is given by:\n\n\n\nwe have shown that this function is computable\nSo the predicate \"x = 0\" is decidable."
+  }
+]

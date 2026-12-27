@@ -1,0 +1,62 @@
+[
+  {
+    "number": 1,
+    "text": "Computability theory\n(CS 6111)\nComputer Science Premaster\nBy\nMansoura University\nFaculty of Computer and Information\nDepartment of Computer Science\nFirst Semester 2020-2021"
+  },
+  {
+    "number": 2,
+    "text": "8\nArithmetic and Gödel's\nincompleteness theorem"
+  },
+  {
+    "number": 3,
+    "text": "Formal arithmetic\nThe language L has its own alphabet, which includes the symbols 0, 1, +,×, = \nand also symbols for logical notions as follows: ¬('not'), \n    ^('and'), \n     v ('or'), \n    ('implies'), \n    ∀ ('for all'), \n    ∃ ('there exists')."
+  },
+  {
+    "number": 4,
+    "text": "Example\nthe false informal statement '5 is even' would be expressed formally in L by the statement"
+  },
+  {
+    "number": 5,
+    "text": "set of all possible meaningful statements"
+  },
+  {
+    "number": 6,
+    "text": "Two conditions"
+  },
+  {
+    "number": 7,
+    "text": "simplified Gödel incompleteness theorem\nA formal system (A, D) (for the language L) consists of\na set A (the axioms) and \nan explicit definition D of the notion of a formal proof of a statement\nRosser shows that there is no formal system of arithmetic satisfying conditions that A is recursive and consistency and completeness \nIn other words, any consistent formal system of arithmetic having a recursive set of axioms is incomplete."
+  },
+  {
+    "number": 8,
+    "text": "simplified Gödel incompleteness theorem"
+  },
+  {
+    "number": 9,
+    "text": "simplified Gödel incompleteness theorem"
+  },
+  {
+    "number": 10,
+    "text": "simplified Gödel incompleteness theorem"
+  },
+  {
+    "number": 11,
+    "text": "Peano arithmetic"
+  },
+  {
+    "number": 12,
+    "text": "ω-consistancy"
+  },
+  {
+    "number": 13,
+    "text": "Gödel incompleteness theorem"
+  },
+  {
+    "number": 14,
+    "text": "Gödel incompleteness (a)."
+  },
+  {
+    "number": 15,
+    "text": "Gödel incompleteness (b)."
+  }
+]

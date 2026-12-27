@@ -1,0 +1,1515 @@
+{
+  "paragraphs": [
+    {
+      "number": 1,
+      "text": "CH 1"
+    },
+    {
+      "number": 2,
+      "text": "Q1. Computability theory mainly studies:\nA) Hardware design\nB) Problems solvable by algorithms\nC) Computer networks\nD) Data storage"
+    },
+    {
+      "number": 3,
+      "text": "Answer: B"
+    },
+    {
+      "number": 5,
+      "text": "Q2. An algorithm is best described as:\nA) A random process\nB) Mechanical rules to solve a problem\nC) A hardware component\nD) A programming language"
+    },
+    {
+      "number": 6,
+      "text": "Answer: B"
+    },
+    {
+      "number": 8,
+      "text": "Q3. The input-output process of an algorithm is often represented as:\nA) White box\nB) Memory unit\nC) Black box\nD) Control unit"
+    },
+    {
+      "number": 9,
+      "text": "Answer: C"
+    },
+    {
+      "number": 11,
+      "text": "Q4. URM stands for:\nA) Universal Recursive Machine\nB) Unlimited Register Machine\nC) Unified Resource Model\nD) Universal Random Machine"
+    },
+    {
+      "number": 12,
+      "text": "Answer: B"
+    },
+    {
+      "number": 14,
+      "text": "Q5. A URM has:\nA) Finite number of registers\nB) One register only\nC) Infinite number of registers\nD) No registers"
+    },
+    {
+      "number": 15,
+      "text": "Answer: C"
+    },
+    {
+      "number": 17,
+      "text": "Q6. The registers in a URM store:\nA) Integers\nB) Natural numbers\nC) Real numbers\nD) Boolean values"
+    },
+    {
+      "number": 18,
+      "text": "Answer: B"
+    },
+    {
+      "number": 20,
+      "text": "Q7. Which instruction sets the content of register to zero?\nA) S(n)\nB) T(m,n)\nC) J(m,n,q)\nD) Z(n)"
+    },
+    {
+      "number": 21,
+      "text": "Answer: D"
+    },
+    {
+      "number": 23,
+      "text": "Q8. The instruction S(n) is used to:\nA) Copy a value\nB) Compare two registers\nC) Increase the value of a register by 1\nD) Reset a register"
+    },
+    {
+      "number": 24,
+      "text": "Answer: C"
+    },
+    {
+      "number": 26,
+      "text": "Q9. The instruction T(m, n) means:\nA) Compare registers m and n\nB) Transfer content of Rn to Rm\nC) Replace Rn by the value in Rm\nD) Set Rm to zero"
+    },
+    {
+      "number": 27,
+      "text": "Answer: C"
+    },
+    {
+      "number": 29,
+      "text": "Q10. The Jump instruction J(m, n, q) compares:\nA) Rm and Rq\nB) Rn and Rq\nC) Rm and Rn\nD) Rq only"
+    },
+    {
+      "number": 30,
+      "text": "Answer: C"
+    },
+    {
+      "number": 32,
+      "text": "Q11. If , the URM will:\nA) Stop\nB) Go to the next instruction\nC) Go to the q-th instruction\nD) Reset all registers"
+    },
+    {
+      "number": 33,
+      "text": "Answer: C"
+    },
+    {
+      "number": 35,
+      "text": "Q12. If , the jump instruction is called:\nA) Conditional jump\nB) Recursive jump\nC) Unconditional jump\nD) Final jump"
+    },
+    {
+      "number": 36,
+      "text": "Answer: C"
+    },
+    {
+      "number": 38,
+      "text": "Q13. A function is URM-computable if:\nA) It can be written in C++\nB) There exists a URM program that computes it\nC) It is always total\nD) It uses finite memory"
+    },
+    {
+      "number": 39,
+      "text": "Answer: B"
+    },
+    {
+      "number": 41,
+      "text": "Q14. The class of URM-computable functions is denoted by:\nA) D\nB) F\nC) C\nD) U"
+    },
+    {
+      "number": 42,
+      "text": "Answer: C"
+    },
+    {
+      "number": 44,
+      "text": "Q15. A partial function:\nA) Is always defined for all inputs\nB) May be undefined for some inputs\nC) Always returns zero\nD) Is not computable"
+    },
+    {
+      "number": 45,
+      "text": "Answer: B"
+    },
+    {
+      "number": 47,
+      "text": "Q16. The notation means:\nA) The program crashes\nB) The program loops forever\nC) The computation converges to b\nD) The input is invalid"
+    },
+    {
+      "number": 48,
+      "text": "Answer: C"
+    },
+    {
+      "number": 50,
+      "text": "Q17. A predicate is defined as:\nA) A function only\nB) A relation or property\nC) An instruction\nD) A register"
+    },
+    {
+      "number": 51,
+      "text": "Answer: B"
+    },
+    {
+      "number": 53,
+      "text": "Q18. A predicate is decidable if:\nA) It is always true\nB) It has a computable characteristic function\nC) It has infinite domain\nD) It is not computable"
+    },
+    {
+      "number": 54,
+      "text": "Answer: B"
+    },
+    {
+      "number": 56,
+      "text": "Q19. The characteristic function of a predicate returns:\nA) Any natural number\nB) -1 or 1\nC) True or False\nD) 1 if true, 0 if false"
+    },
+    {
+      "number": 57,
+      "text": "Answer: D"
+    },
+    {
+      "number": 59,
+      "text": "Q20. The predicate is decidable because:\nA) x is always zero\nB) Its characteristic function is computable\nC) It is a total function\nD) It has no inputs"
+    },
+    {
+      "number": 60,
+      "text": "Answer: B"
+    },
+    {
+      "number": 61,
+      "text": "CH 2"
+    },
+    {
+      "number": 62,
+      "text": "Q1. Which of the following is a basic computable function?\nA) Multiplication\nB) Zero function\nC) Division\nD) Remainder"
+    },
+    {
+      "number": 63,
+      "text": "Answer: B"
+    },
+    {
+      "number": 65,
+      "text": "Q2. The zero function is defined as:\nA) 0(x) = x\nB) 0(x) = 1\nC) 0(x) = 0 for all x\nD) 0(x) = x + 1"
+    },
+    {
+      "number": 66,
+      "text": "Answer: C"
+    },
+    {
+      "number": 68,
+      "text": "Q3. The successor function computes:\nA) x − 1\nB) x\nC) x + 1\nD) x × x"
+    },
+    {
+      "number": 69,
+      "text": "Answer: C"
+    },
+    {
+      "number": 71,
+      "text": "Q4. The URM instruction that computes the successor function is:\nA) Z(1)\nB) T(1,2)\nC) J(1,1,2)\nD) S(1)"
+    },
+    {
+      "number": 72,
+      "text": "Answer: D"
+    },
+    {
+      "number": 74,
+      "text": "Q5. The projection function returns:\nA) The sum of inputs\nB) A constant value\nC) One selected input xi\nD) The maximum value"
+    },
+    {
+      "number": 75,
+      "text": "Answer: C"
+    },
+    {
+      "number": 77,
+      "text": "Q6. The URM instruction used to compute a projection function is:\nA) Z(1)\nB) S(1)\nC) T(i,1)\nD) J(i,1,2)"
+    },
+    {
+      "number": 78,
+      "text": "Answer: C"
+    },
+    {
+      "number": 80,
+      "text": "Q7. A URM program is in standard form if:\nA) It has no jump instructions\nB) All registers are zero\nC) Each jump target q satisfies q ≤ s + 1\nD) It contains only one instruction"
+    },
+    {
+      "number": 81,
+      "text": "Answer: C"
+    },
+    {
+      "number": 83,
+      "text": "Q8. Concatenation of two URM programs means:\nA) Executing them in parallel\nB) Joining one program after the other\nC) Replacing instructions\nD) Removing jumps"
+    },
+    {
+      "number": 84,
+      "text": "Answer: B"
+    },
+    {
+      "number": 86,
+      "text": "Q9. When concatenating programs P and Q, jump addresses in Q are:\nA) Removed\nB) Decreased\nC) Kept unchanged\nD) Increased by the length of P"
+    },
+    {
+      "number": 87,
+      "text": "Answer: D"
+    },
+    {
+      "number": 89,
+      "text": "Q10. Substitution is a method used to:\nA) Delete functions\nB) Compare functions\nC) Build new functions from existing ones\nD) Stop recursion"
+    },
+    {
+      "number": 90,
+      "text": "Answer: C"
+    },
+    {
+      "number": 92,
+      "text": "Q11. If f and g₁, g₂, …, gₖ are computable, then h formed by substitution is:\nA) Not computable\nB) Always constant\nC) Partial only\nD) Computable"
+    },
+    {
+      "number": 93,
+      "text": "Answer: D"
+    },
+    {
+      "number": 95,
+      "text": "Q12. Recursion defines a function by:\nA) Guessing values\nB) Using future values\nC) Using previously defined values\nD) Using random values"
+    },
+    {
+      "number": 96,
+      "text": "Answer: C"
+    },
+    {
+      "number": 98,
+      "text": "Q13. The recursion\nh(x,0) ≈ f(x), h(x,y+1) ≈ g(x,y,h(x,y))\nis called:\nA) Minimal recursion\nB) General recursion\nC) Primitive recursion\nD) Infinite recursion"
+    },
+    {
+      "number": 99,
+      "text": "Answer: C"
+    },
+    {
+      "number": 101,
+      "text": "Q14. Which of the following is computable by recursion (Theorem 4.5)?\nA) Random number\nB) x × y\nC) Halting problem\nD) Infinite loop"
+    },
+    {
+      "number": 102,
+      "text": "Answer: B"
+    },
+    {
+      "number": 104,
+      "text": "Q15. The function min (x, y) is:\nA) Not computable\nB) Computable\nC) Partial only\nD) Undefined"
+    },
+    {
+      "number": 105,
+      "text": "Answer: B"
+    },
+    {
+      "number": 107,
+      "text": "Q16. If M(x) and Q(x) are decidable predicates, then M(x) AND Q(x) is:\nA) Undecidable\nB) Partially decidable\nC) Decidable\nD) Recursive only"
+    },
+    {
+      "number": 108,
+      "text": "Answer: C"
+    },
+    {
+      "number": 110,
+      "text": "Q17. The characteristic function of (M(x) AND Q(x)) is:\nA) CM(x) + CQ(x)\nB) max (CM(x), CQ(x))\nC) CM(x) × CQ(x)\nD) CM(x) − CQ(x)"
+    },
+    {
+      "number": 111,
+      "text": "Answer: C"
+    },
+    {
+      "number": 113,
+      "text": "Q18. Minimalisation finds:\nA) The greatest value of y\nB) Any value of y\nC) The least y such that f(x,y)=0\nD) The sum of all y"
+    },
+    {
+      "number": 114,
+      "text": "Answer: C"
+    },
+    {
+      "number": 116,
+      "text": "Q19. Minimalisation may produce:\nA) Only total functions\nB) Only constant functions\nC) Partial functions\nD) Boolean functions only"
+    },
+    {
+      "number": 117,
+      "text": "Answer: C"
+    },
+    {
+      "number": 119,
+      "text": "Q20. The symbol μ in minimalisation represents:\nA) Maximum value\nB) Random choice\nC) Least value\nD) Final value"
+    },
+    {
+      "number": 120,
+      "text": "Answer: C"
+    },
+    {
+      "number": 122,
+      "text": "CH3"
+    },
+    {
+      "number": 123,
+      "text": "Q1. The fundamental result of computability theory states that:\nA) Different models compute different classes of functions\nB) Only Turing machines define computability\nC) All models of effective computability define the same class of functions\nD) URM is more powerful than Turing machines"
+    },
+    {
+      "number": 124,
+      "text": "Answer: C"
+    },
+    {
+      "number": 126,
+      "text": "Q2. The common class of functions defined by all models of computability is denoted by:\nA) PR\nB) R\nC) C\nD) TM"
+    },
+    {
+      "number": 127,
+      "text": "Answer: C"
+    },
+    {
+      "number": 129,
+      "text": "Q3. Which of the following is NOT a model of computability?\nA) Turing machines\nB) URM\nC) Post systems\nD) Finite automata"
+    },
+    {
+      "number": 130,
+      "text": "Answer: D"
+    },
+    {
+      "number": 132,
+      "text": "Q4. The class R refers to:\nA) Total recursive functions\nB) Primitive recursive functions\nC) Partial recursive functions\nD) Random functions"
+    },
+    {
+      "number": 133,
+      "text": "Answer: C"
+    },
+    {
+      "number": 135,
+      "text": "Q5. Partial recursive functions are closed under all EXCEPT:\nA) Substitution\nB) Recursion\nC) Minimalisation\nD) Projection"
+    },
+    {
+      "number": 136,
+      "text": "Answer: D"
+    },
+    {
+      "number": 138,
+      "text": "Q6. Primitive recursive functions are closed under:\nA) Substitution and minimalisation\nB) Substitution and recursion\nC) Minimalisation only\nD) Recursion and minimalisation"
+    },
+    {
+      "number": 139,
+      "text": "Answer: B"
+    },
+    {
+      "number": 141,
+      "text": "Q7. A primitive recursive predicate is one whose:\nA) Domain is finite\nB) Output is always 1\nC) Characteristic function is primitive recursive\nD) Characteristic function is partial"
+    },
+    {
+      "number": 142,
+      "text": "Answer: C"
+    },
+    {
+      "number": 144,
+      "text": "Q8. A Turing machine has:\nA) A finite tape\nB) An infinite tape in one direction\nC) An infinite tape in both directions\nD) No tape"
+    },
+    {
+      "number": 145,
+      "text": "Answer: C"
+    },
+    {
+      "number": 147,
+      "text": "Q9. Which of the following is NOT an operation of a Turing machine?\nA) Write a symbol\nB) Erase a symbol\nC) Move left or right\nD) Jump to instruction q"
+    },
+    {
+      "number": 148,
+      "text": "Answer: D"
+    },
+    {
+      "number": 150,
+      "text": "Q10. The head of a Turing machine can move:\nA) Only right\nB) Only left\nC) Left or right\nD) Up and down"
+    },
+    {
+      "number": 151,
+      "text": "Answer: C"
+    },
+    {
+      "number": 153,
+      "text": "Q11. In a Turing machine, computation stops when:\nA) The tape is full\nB) A blank symbol is scanned (as in the example)\nC) The head moves left\nD) A symbol is erased"
+    },
+    {
+      "number": 154,
+      "text": "Answer: B"
+    },
+    {
+      "number": 156,
+      "text": "Q12. The function x + y is:\nA) Not computable\nB) Only URM-computable\nC) Turing-computable\nD) Post-computable only"
+    },
+    {
+      "number": 157,
+      "text": "Answer: C"
+    },
+    {
+      "number": 159,
+      "text": "Q13. Post and Markov systems are based on:\nA) Numbers\nB) Graphs\nC) Strings of symbols\nD) Boolean values"
+    },
+    {
+      "number": 160,
+      "text": "Answer: C"
+    },
+    {
+      "number": 162,
+      "text": "Q14. In Post systems, a computation is a process of:\nA) Changing numbers into strings\nB) Changing one string into another\nC) Comparing two strings\nD) Deleting all symbols"
+    },
+    {
+      "number": 163,
+      "text": "Answer: B"
+    },
+    {
+      "number": 165,
+      "text": "Q15. The set Σ* represents:\nA) The alphabet\nB) A single symbol\nC) All possible strings over Σ\nD) The empty string"
+    },
+    {
+      "number": 166,
+      "text": "Answer: C"
+    },
+    {
+      "number": 168,
+      "text": "Q16. The symbol Λ represents:\nA) The alphabet\nB) The empty string\nC) A production rule\nD) A register"
+    },
+    {
+      "number": 169,
+      "text": "Answer: B"
+    },
+    {
+      "number": 171,
+      "text": "Q17. A function is Post-computable if:\nA) It is URM-computable\nB) Its graph is post-generable\nC) It is primitive recursive\nD) It is total"
+    },
+    {
+      "number": 172,
+      "text": "Answer: B"
+    },
+    {
+      "number": 174,
+      "text": "Q18. Markov-computability is equivalent to:\nA) URM-computability\nB) Turing-computability\nC) Post-computability\nD) Primitive recursion"
+    },
+    {
+      "number": 175,
+      "text": "Answer: C"
+    },
+    {
+      "number": 177,
+      "text": "Q19. Church’s thesis states that:\nA) Every recursive function is primitive recursive\nB) Every computable function is Turing-computable\nC) Effective computability equals URM-computability\nD) Turing machines are more powerful than URM"
+    },
+    {
+      "number": 178,
+      "text": "Answer: C"
+    },
+    {
+      "number": 180,
+      "text": "Q20. Which of the following supports Church’s thesis?\nA) Different models compute different results\nB) All models lead to the same class of computable functions\nC) Only machines can compute functions\nD) Recursive functions are finite"
+    },
+    {
+      "number": 181,
+      "text": "Answer: B"
+    },
+    {
+      "number": 183,
+      "text": "CH 4"
+    },
+    {
+      "number": 184,
+      "text": "Q1. A set X is called denumerable if there exists:\nA) An injective function from ℕ to X\nB) A bijective function from X to ℕ\nC) A surjective function from X to ℕ\nD) A partial function from X to ℕ"
+    },
+    {
+      "number": 185,
+      "text": "Answer: B"
+    },
+    {
+      "number": 187,
+      "text": "Q2. A set X is called enumerable if there exists:\nA) A bijective function from ℕ to X\nB) A surjective function from ℕ to X\nC) An injective function from X to ℕ\nD) A constant function"
+    },
+    {
+      "number": 188,
+      "text": "Answer: B"
+    },
+    {
+      "number": 190,
+      "text": "Q3. The set I of URM instructions is:\nA) Finite\nB) Uncountable\nC) Effectively denumerable\nD) Not enumerable"
+    },
+    {
+      "number": 191,
+      "text": "Answer: C"
+    },
+    {
+      "number": 193,
+      "text": "Q4. The function π(m, n) is mainly used to:\nA) Decode instructions\nB) Encode two natural numbers into one\nC) Define partial functions\nD) Test computability"
+    },
+    {
+      "number": 194,
+      "text": "Answer: B"
+    },
+    {
+      "number": 196,
+      "text": "Q5. The value of π(m, n) is always:\nA) A real number\nB) A negative integer\nC) A natural number\nD) Undefined"
+    },
+    {
+      "number": 197,
+      "text": "Answer: C"
+    },
+    {
+      "number": 199,
+      "text": "Q6. The functions π₁(x) and π₂(x) are used to:\nA) Encode numbers\nB) Decode an encoded pair\nC) Define URM instructions\nD) Test halting"
+    },
+    {
+      "number": 200,
+      "text": "Answer: B"
+    },
+    {
+      "number": 202,
+      "text": "Q7. The set P of all URM programs is:\nA) Finite\nB) Not enumerable\nC) Effectively denumerable\nD) Uncomputable"
+    },
+    {
+      "number": 203,
+      "text": "Answer: C"
+    },
+    {
+      "number": 205,
+      "text": "Q8. The function β(I) is used to:\nA) Encode a URM program\nB) Encode a single URM instruction\nC) Decode a program\nD) Execute a program"
+    },
+    {
+      "number": 206,
+      "text": "Answer: B"
+    },
+    {
+      "number": 208,
+      "text": "Q9. If the instruction is S(k), then β(S(k)) equals:\nA) 4k\nB) 4k + 1\nC) 4k + 2\nD) 4k + 3"
+    },
+    {
+      "number": 209,
+      "text": "Answer: B"
+    },
+    {
+      "number": 211,
+      "text": "Q10. If the instruction is Z(k), then β(Z(k)) equals:\nA) 4k\nB) 4k + 1\nC) 4k + 2\nD) 4k + 3"
+    },
+    {
+      "number": 212,
+      "text": "Answer: A"
+    },
+    {
+      "number": 214,
+      "text": "Q11. The function γ(P) represents:\nA) The output of program P\nB) The number of instructions in P\nC) The code number of program P\nD) The execution time of P"
+    },
+    {
+      "number": 215,
+      "text": "Answer: C"
+    },
+    {
+      "number": 217,
+      "text": "Q12. The function τ (a₁, … , aₖ) is used to:\nA) Decode a sequence\nB) Encode a finite sequence of numbers\nC) Define partial functions\nD) Test diagonalization"
+    },
+    {
+      "number": 218,
+      "text": "Answer: B"
+    },
+    {
+      "number": 220,
+      "text": "Q13. Diagonal method is used to show that:\nA) All functions are computable\nB) There exists a total non-computable function\nC) All functions are partial\nD) URM programs always halt"
+    },
+    {
+      "number": 221,
+      "text": "Answer: B"
+    },
+    {
+      "number": 223,
+      "text": "Q14. In diagonalization, the function f(n):\nA) Equals φₙ(n)\nB) Is undefined for all n\nC) Differs from φₙ(n) for each n\nD) Is always zero"
+    },
+    {
+      "number": 224,
+      "text": "Answer: C"
+    },
+    {
+      "number": 226,
+      "text": "Q15. The function φₙ(m) represents:\nA) The nth program\nB) The output of the nth computable function on input m\nC) A primitive recursive function\nD) A decoding function"
+    },
+    {
+      "number": 227,
+      "text": "Answer: B"
+    },
+    {
+      "number": 229,
+      "text": "Q16. The s-m-n theorem is also called:\nA) Church’s theorem\nB) Diagonal theorem\nC) Parameterization theorem\nD) Halting theorem"
+    },
+    {
+      "number": 230,
+      "text": "Answer: C"
+    },
+    {
+      "number": 232,
+      "text": "Q17. The s-m-n theorem guarantees the existence of:\nA) A non-computable function\nB) A total computable function\nC) A partial non-computable function\nD) An uncountable set"
+    },
+    {
+      "number": 233,
+      "text": "Answer: B"
+    },
+    {
+      "number": 235,
+      "text": "Q18. The function Sₘⁿ(e, x) in the s-m-n theorem is:\nA) Partial and non-computable\nB) Total and computable\nC) Partial and computable\nD) Not effectively defined"
+    },
+    {
+      "number": 236,
+      "text": "Answer: B"
+    },
+    {
+      "number": 238,
+      "text": "Q19. The effectiveness of γ and γ⁻¹ implies that:\nA) URM programs are finite\nB) Encoding and decoding programs are computable\nC) All functions halt\nD) Diagonalization fails"
+    },
+    {
+      "number": 239,
+      "text": "Answer: B"
+    },
+    {
+      "number": 241,
+      "text": "Q20. According to Church’s thesis, every effectively computable function is:\nA) Partial\nB) Primitive recursive\nC) Computable\nD) Non-enumerable"
+    },
+    {
+      "number": 242,
+      "text": "Answer: C"
+    },
+    {
+      "number": 244,
+      "text": "Ch 5"
+    },
+    {
+      "number": 246,
+      "text": "Q1. A universal program is a program that:\nA) Solves the halting problem\nB) Computes only one function\nC) Embodies all other programs\nD) Works only for URM"
+    },
+    {
+      "number": 247,
+      "text": "Answer: C"
+    },
+    {
+      "number": 249,
+      "text": "Q2. The function ψ(x, y) ≈ φₓ(y) is called:\nA) Partial function\nB) Primitive recursive function\nC) Universal function\nD) Characteristic function"
+    },
+    {
+      "number": 250,
+      "text": "Answer: C"
+    },
+    {
+      "number": 252,
+      "text": "Q3. The function ψ is universal because:\nA) It is primitive recursive\nB) It computes only one function\nC) It represents all unary computable functions\nD) It halts on all inputs"
+    },
+    {
+      "number": 253,
+      "text": "Answer: C"
+    },
+    {
+      "number": 255,
+      "text": "Q4. If g(y) = ψ (m, y), then g(y) equals:\nA) φᵧ(m)\nB) φₘ(y)\nC) ψ (y, m)\nD) φᵧ(y)"
+    },
+    {
+      "number": 256,
+      "text": "Answer: B"
+    },
+    {
+      "number": 258,
+      "text": "Q5. The universal function for n-ary computable functions is:\nA) An n-ary function\nB) An (n−1)-ary function\nC) An (n+1)-ary function\nD) A binary function only"
+    },
+    {
+      "number": 259,
+      "text": "Answer: C"
+    },
+    {
+      "number": 261,
+      "text": "Q6. The universal function ψᵁ is defined as:\nA) ψᵁ(x) = φₓ(x)\nB) ψᵁ (e, x₁, … , xₙ) = φₑ(x₁, … , xₙ)\nC) ψᵁ(x, y) = x + y\nD) ψᵁ(e) = φₑ"
+    },
+    {
+      "number": 262,
+      "text": "Answer: B"
+    },
+    {
+      "number": 264,
+      "text": "Q7. A universal program is a program that computes:\nA) φ₀ only\nB) ψᵁ\nC) A primitive recursive function\nD) A constant function"
+    },
+    {
+      "number": 265,
+      "text": "Answer: B"
+    },
+    {
+      "number": 267,
+      "text": "Q8. The theorem about universal functions states that:\nA) ψᵁ is not computable\nB) ψᵁ is primitive recursive\nC) ψᵁ is computable\nD) ψᵁ is finite"
+    },
+    {
+      "number": 268,
+      "text": "Answer: C"
+    },
+    {
+      "number": 270,
+      "text": "Q9. In the proof of computability of ψᵁ, the number e represents:\nA) The input value\nB) The number of steps\nC) The program code (index)\nD) The output"
+    },
+    {
+      "number": 271,
+      "text": "Answer: C"
+    },
+    {
+      "number": 273,
+      "text": "Q10. During simulation of Pₑ(x), the final output is taken from:\nA) R₀\nB) R₁\nC) R₂\nD) Any register"
+    },
+    {
+      "number": 274,
+      "text": "Answer: B"
+    },
+    {
+      "number": 276,
+      "text": "Q11. According to the proof, ψᵁ(e, x) is computable because of:\nA) Minimalisation\nB) Diagonal method\nC) Church’s thesis\nD) Primitive recursion"
+    },
+    {
+      "number": 277,
+      "text": "Answer: C"
+    },
+    {
+      "number": 279,
+      "text": "Q12. The configuration of a computation can be coded using:\nA) A string\nB) A graph\nC) A single natural number\nD) A boolean value"
+    },
+    {
+      "number": 280,
+      "text": "Answer: C"
+    },
+    {
+      "number": 282,
+      "text": "Q13. The configuration code c is defined as:\nA) A sum of registers\nB) A product of prime powers\nC) A binary number\nD) A recursive function"
+    },
+    {
+      "number": 283,
+      "text": "Answer: B"
+    },
+    {
+      "number": 285,
+      "text": "Q14. The function cₙ(e, x, t) represents:\nA) The output of the computation\nB) The configuration after t steps\nC) The input of the program\nD) The final state only"
+    },
+    {
+      "number": 286,
+      "text": "Answer: B"
+    },
+    {
+      "number": 288,
+      "text": "Q15. The function jₙ(e, x, t) gives:\nA) The content of register R₁\nB) The program code\nC) The next instruction number\nD) The output value"
+    },
+    {
+      "number": 289,
+      "text": "Answer: C"
+    },
+    {
+      "number": 291,
+      "text": "Q16. The function σₙ(e, x, t) is defined as:\nA) σₙ = cₙ + jₙ\nB) σₙ = φₑ(x)\nC) σₙ = π(cₙ, jₙ)\nD) σₙ = U(z)"
+    },
+    {
+      "number": 292,
+      "text": "Answer: C"
+    },
+    {
+      "number": 294,
+      "text": "Q17. Kleene’s Normal Form Theorem states the existence of:\nA) A partial function U and undecidable predicate T\nB) A total computable function U and decidable predicate Tₙ\nC) A primitive recursive U only\nD) A universal predicate only"
+    },
+    {
+      "number": 295,
+      "text": "Answer: B"
+    },
+    {
+      "number": 297,
+      "text": "Q18. According to Kleene’s theorem, φₑ(x) is defined iff:\nA) U(x) is defined\nB) ∀z Tₙ(e, x, z)\nC) ∃z Tₙ(e, x, z)\nD) z = 0"
+    },
+    {
+      "number": 298,
+      "text": "Answer: C"
+    },
+    {
+      "number": 300,
+      "text": "Q19. The μ-operator is used to:\nA) Encode numbers\nB) Search for the smallest number satisfying a predicate\nC) Define total functions only\nD) Decode programs"
+    },
+    {
+      "number": 301,
+      "text": "Answer: B"
+    },
+    {
+      "number": 303,
+      "text": "Q20. One application of universal programs is:\nA) Solving the halting problem\nB) Combining φₓ and φᵧ to form a product\nC) Making all functions primitive recursive\nD) Eliminating recursion"
+    },
+    {
+      "number": 304,
+      "text": "Answer: B"
+    },
+    {
+      "number": 306,
+      "text": "Ch 6"
+    },
+    {
+      "number": 308,
+      "text": "Q1. A predicate M(x) is said to be decidable if:\nA) Its domain is finite\nB) Its characteristic function is computable\nC) Its characteristic function is partial\nD) It never halts"
+    },
+    {
+      "number": 309,
+      "text": "Answer: B"
+    },
+    {
+      "number": 311,
+      "text": "Q2. The characteristic function Cₘ(x) returns:\nA) Any natural number\nB) Only 1\nC) 1 if M(x) holds, and 0 otherwise\nD) Undefined values only"
+    },
+    {
+      "number": 312,
+      "text": "Answer: C"
+    },
+    {
+      "number": 314,
+      "text": "Q3. A predicate is undecidable when:\nA) Its characteristic function is partial\nB) Its characteristic function is computable\nC) Its characteristic function is not computable\nD) Its domain is empty"
+    },
+    {
+      "number": 315,
+      "text": "Answer: C"
+    },
+    {
+      "number": 317,
+      "text": "Q4. Which of the following is equivalent to “decidable”?\nA) Partially computable\nB) Recursively solvable\nC) Semi-computable\nD) Recursively enumerable"
+    },
+    {
+      "number": 318,
+      "text": "Answer: B"
+    },
+    {
+      "number": 320,
+      "text": "Q5. An algorithm that computes the characteristic function of M(x) is called:\nA) Universal program\nB) Decision procedure\nC) Encoding function\nD) Transition function"
+    },
+    {
+      "number": 321,
+      "text": "Answer: B"
+    },
+    {
+      "number": 323,
+      "text": "Q6. Which of the following predicates is an example of a decidable predicate?\nA) “Is x even?”\nB) “Does program P halt?”\nC) “Is x ∈ Wₓ ?”\nD) “Is φₓ total?”"
+    },
+    {
+      "number": 324,
+      "text": "Answer: A"
+    },
+    {
+      "number": 326,
+      "text": "Q7. A predicate is partially decidable if its characteristic function is:\nA) Total computable\nB) Partial computable\nC) Non-computable\nD) Constant"
+    },
+    {
+      "number": 327,
+      "text": "Answer: B"
+    },
+    {
+      "number": 329,
+      "text": "Q8. Partially decidable predicates are also called:\nA) Decidable\nB) Recursive\nC) Semi-computable\nD) Finite"
+    },
+    {
+      "number": 330,
+      "text": "Answer: C"
+    },
+    {
+      "number": 332,
+      "text": "Q9. Which of the following problems is undecidable?\nA) “Is x even?”\nB) “x ∈ Wₓ”\nC) “Is x = 0?”\nD) “Is x > 1?”"
+    },
+    {
+      "number": 333,
+      "text": "Answer: B"
+    },
+    {
+      "number": 335,
+      "text": "Q10. The undecidability of “x ∈ Wₓ” is proved using:\nA) Recursion\nB) Induction\nC) Diagonalisation\nD) Substitution"
+    },
+    {
+      "number": 336,
+      "text": "Answer: C"
+    },
+    {
+      "number": 338,
+      "text": "Q11. The Halting Problem is:\nA) Decidable\nB) Partially decidable\nC) Undecidable\nD) Primitive recursive"
+    },
+    {
+      "number": 339,
+      "text": "Answer: C"
+    },
+    {
+      "number": 341,
+      "text": "Q12. A predicate M(x) is partially decidable iff:\nA) There exists a computable function g such that M(x) iff x ∈ Domain(g)\nB) M(x) is always true\nC) M(x) is decidable\nD) M(x) has a finite domain"
+    },
+    {
+      "number": 342,
+      "text": "Answer: A"
+    },
+    {
+      "number": 344,
+      "text": "Q13. A predicate M(x) is partially decidable iff:\nA) There exists an undecidable predicate R(x, y)\nB) There exists a decidable predicate R(x, y) such that M(x) iff R(x, y)\nC) M(x) is false for all x\nD) M(x) is computable"
+    },
+    {
+      "number": 345,
+      "text": "Answer: B"
+    },
+    {
+      "number": 347,
+      "text": "Q14. Which of the following statements is undecidable?\nA) “Is x even?”\nB) “φₓ = φᵧ”\nC) “x = y”\nD) “x < y”"
+    },
+    {
+      "number": 348,
+      "text": "Answer: B"
+    },
+    {
+      "number": 350,
+      "text": "Q15. The Zero Function problem is:\nA) Decidable\nB) Partially decidable\nC) Undecidable\nD) Primitive recursive"
+    },
+    {
+      "number": 351,
+      "text": "Answer: C"
+    },
+    {
+      "number": 353,
+      "text": "Q16. A predicate is undecidable if:\nA) It always halts\nB) It has no algorithmic solution\nC) Its output is always 0\nD) It is partially computable"
+    },
+    {
+      "number": 354,
+      "text": "Answer: B"
+    },
+    {
+      "number": 356,
+      "text": "Q17. The Halting Problem proof is similar to:\nA) Primitive recursion\nB) Sturm theorem\nC) Diagonalisation method\nD) Universal computation"
+    },
+    {
+      "number": 357,
+      "text": "Answer: C"
+    },
+    {
+      "number": 359,
+      "text": "Q18. Sturm’s theorem is related to:\nA) Undecidability of programs\nB) Zeros of real polynomials\nC) Halting problem\nD) Primitive recursion"
+    },
+    {
+      "number": 360,
+      "text": "Answer: B"
+    },
+    {
+      "number": 362,
+      "text": "Q19. According to Sturm’s theorem, the number of zeros of p(x) in [a, b] equals:\nA) δ(b) − δ(a)\nB) δ(a) + δ(b)\nC) δ(a) − δ(b)\nD) δ(a) × δ(b)"
+    },
+    {
+      "number": 363,
+      "text": "Answer: C"
+    },
+    {
+      "number": 365,
+      "text": "Q20. Sturm’s theorem shows an example of a problem that is:\nA) Undecidable\nB) Partially decidable\nC) Decidable\nD) Non-computable"
+    },
+    {
+      "number": 366,
+      "text": "Answer: C"
+    },
+    {
+      "number": 369,
+      "text": "Ch 7"
+    },
+    {
+      "number": 370,
+      "text": "Q1. A set A ⊆ ℕ is recursive iff:\nA) A is infinite\nB) A is r.e.\nC) The characteristic function Cₐ is computable\nD) A is Diophantine"
+    },
+    {
+      "number": 371,
+      "text": "Answer: C"
+    },
+    {
+      "number": 373,
+      "text": "Q2. The characteristic function Cₐ(x) equals:\nA) x\nB) 1 if x ∈ A, otherwise 0\nC) 0 if x ∈ A, otherwise 1\nD) h(x)"
+    },
+    {
+      "number": 374,
+      "text": "Answer: B"
+    },
+    {
+      "number": 376,
+      "text": "Q3. A predicate “x ∈ A” is decidable iff:\nA) A is r.e.\nB) A is infinite\nC) A is recursive\nD) A is productive"
+    },
+    {
+      "number": 377,
+      "text": "Answer: C"
+    },
+    {
+      "number": 379,
+      "text": "Q4. Which of the following sets is recursive?\nA) K = {x : x ∈ Wₓ}\nB) Set of even numbers\nC) Complement of K\nD) Creative set"
+    },
+    {
+      "number": 380,
+      "text": "Answer: B"
+    },
+    {
+      "number": 382,
+      "text": "Q5. A recursively enumerable (r.e.) set A can be written as:\nA) A = {0,1,2,…}\nB) A = {h(0), h(1), h(2), …} where h is total computable\nC) A finite set\nD) A complement of a recursive set"
+    },
+    {
+      "number": 383,
+      "text": "Answer: B"
+    },
+    {
+      "number": 385,
+      "text": "Q6. A set A is r.e. iff:\nA) Its characteristic function is total computable\nB) “x ∈ A” is partially decidable\nC) Both A and Ā are r.e.\nD) A is finite"
+    },
+    {
+      "number": 386,
+      "text": "Answer: B"
+    },
+    {
+      "number": 388,
+      "text": "Q7. Which of the following is r.e. but not recursive?\nA) Set of even numbers\nB) Finite set\nC) K = {x : x ∈ Wₓ}\nD) Empty set"
+    },
+    {
+      "number": 389,
+      "text": "Answer: C"
+    },
+    {
+      "number": 391,
+      "text": "Q8. A Diophantine set A satisfies:\nA) x ∈ A iff ∀y p(x,y)=0\nB) x ∈ A iff ∃y₁,…,yₙ such that p(x,y₁,…,yₙ)=0\nC) A is always recursive\nD) A is always finite"
+    },
+    {
+      "number": 392,
+      "text": "Answer: B"
+    },
+    {
+      "number": 394,
+      "text": "Q9. Every recursively enumerable set is:\nA) Recursive\nB) Finite\nC) Diophantine\nD) Productive"
+    },
+    {
+      "number": 395,
+      "text": "Answer: C"
+    },
+    {
+      "number": 397,
+      "text": "Q10. A set is recursive iff:\nA) A is infinite\nB) A is r.e.\nC) Both A and its complement are r.e.\nD) A is Diophantine"
+    },
+    {
+      "number": 398,
+      "text": "Answer: C"
+    },
+    {
+      "number": 400,
+      "text": "Q11. A set A is productive if:\nA) A is recursive\nB) A is r.e.\nC) There exists a computable function g such that g(x) ∈ A \\ Wₓ\nD) A is finite"
+    },
+    {
+      "number": 401,
+      "text": "Answer: C"
+    },
+    {
+      "number": 403,
+      "text": "Q12. The function g in a productive set is called:\nA) Enumeration function\nB) Characteristic function\nC) Productive function\nD) Partial function"
+    },
+    {
+      "number": 404,
+      "text": "Answer: C"
+    },
+    {
+      "number": 406,
+      "text": "Q13. Which of the following is a productive set?\nA) {x : φₓ = 0}\nB) {x : φₓ ≠ 0}\nC) Set of even numbers\nD) Finite set"
+    },
+    {
+      "number": 407,
+      "text": "Answer: B"
+    },
+    {
+      "number": 409,
+      "text": "Q14. A set A is creative if:\nA) A is recursive\nB) A is productive\nC) A is r.e. and Ā is productive\nD) A and Ā are recursive"
+    },
+    {
+      "number": 410,
+      "text": "Answer: C"
+    },
+    {
+      "number": 412,
+      "text": "Q15. Which of the following is a creative set?\nA) {x : c ∈ Wₓ}\nB) {x : c ∉ Wₓ}\nC) Set of even numbers\nD) Empty set"
+    },
+    {
+      "number": 413,
+      "text": "Answer: A"
+    },
+    {
+      "number": 415,
+      "text": "Q16. A simple set A satisfies:\nA) A is recursive\nB) A is finite\nC) A is r.e. and infinite\nD) A contains an infinite r.e. subset"
+    },
+    {
+      "number": 416,
+      "text": "Answer: C"
+    },
+    {
+      "number": 418,
+      "text": "Q17. A simple set is:\nA) Recursive\nB) Creative\nC) Neither recursive nor creative\nD) Finite"
+    },
+    {
+      "number": 419,
+      "text": "Answer: C"
+    },
+    {
+      "number": 421,
+      "text": "Q18. If A is recursive, then:\nA) A is r.e. only\nB) Ā is not r.e.\nC) Both A and Ā are r.e.\nD) A is productive"
+    },
+    {
+      "number": 422,
+      "text": "Answer: C"
+    },
+    {
+      "number": 424,
+      "text": "Q19. Which statement is TRUE?\nA) Every r.e. set is recursive\nB) Every recursive set is r.e.\nC) Every Diophantine set is recursive\nD) Every productive set is recursive"
+    },
+    {
+      "number": 425,
+      "text": "Answer: B"
+    },
+    {
+      "number": 427,
+      "text": "Q20. The predicate “x ∈ A” is partially decidable means:\nA) It always halts\nB) It never halts\nC) It halts only when x ∈ A\nD) It halts only when x ∉ A"
+    },
+    {
+      "number": 428,
+      "text": "Answer: C"
+    },
+    {
+      "number": 430,
+      "text": "Written     Ch1"
+    },
+    {
+      "number": 431,
+      "text": "Define the following concepts:"
+    },
+    {
+      "number": 432,
+      "text": "1. Algorithms or effective procedures: An algorithm or effective procedure is a mechanical rule, or automatic method, or program for performing some mathematical operation. Algorithms can be represented informally as shown below."
+    },
+    {
+      "number": 433,
+      "text": "The input is the raw data or object on which the operation is to be performed."
+    },
+    {
+      "number": 434,
+      "text": "The output is produced mechanically by the black box which could be thought of as a calculating machine, a computer, or a schoolboy."
+    },
+    {
+      "number": 435,
+      "text": "The algorithm is the procedure or method that is carried out by the black box to obtain the output from the input."
+    },
+    {
+      "number": 437,
+      "text": "2. The unlimited register machine (URM): The URM has a infinite number of registers labeled R1, R2 , R3, … each of which at any moment of time contains a natural number: we denote the number contained Rn by rn"
+    },
+    {
+      "number": 438,
+      "text": "It has four instruction :"
+    },
+    {
+      "number": 439,
+      "text": "1.  Zero instruction: Z(n), to change the contents of Rn to 0."
+    },
+    {
+      "number": 440,
+      "text": "2.  Successor instruction: S(n) , to increase the contents of Rn by 1."
+    },
+    {
+      "number": 441,
+      "text": "3. Transfer instruction: T(m, n) , to replace the contents of Rn by the number rm contained"
+    },
+    {
+      "number": 442,
+      "text": "in rm"
+    },
+    {
+      "number": 443,
+      "text": "4.   Jump Instruction"
+    },
+    {
+      "number": 444,
+      "text": "The contents of registers Rₘ and Rₙ are compared, then:"
+    },
+    {
+      "number": 445,
+      "text": "If rₘ = rₙ, the URM proceeds to the q-th instruction in the program."
+    },
+    {
+      "number": 446,
+      "text": "If m = n (i.e., rₘ = rₘ), this is called an unconditional jump."
+    },
+    {
+      "number": 447,
+      "text": "If rₘ ≠ rₙ, the URM proceeds to the next instruction in the program.                                2 2. Consider the following program P:"
+    },
+    {
+      "number": 448,
+      "text": "I1: \tJ(1, 2, 6)"
+    },
+    {
+      "number": 449,
+      "text": "I2:\tS(2)"
+    },
+    {
+      "number": 450,
+      "text": "I3:\tS(3)"
+    },
+    {
+      "number": 451,
+      "text": "I4:\tJ(1, 2, 6)"
+    },
+    {
+      "number": 452,
+      "text": "I5:\tJ(1, 1, 2)"
+    },
+    {
+      "number": 453,
+      "text": "I6:\tT(3, 1)"
+    },
+    {
+      "number": 454,
+      "text": "Initial configuration is"
+    },
+    {
+      "number": 455,
+      "text": "R1                       R2                      R3                     R4                       R5   …."
+    },
+    {
+      "number": 458,
+      "text": "."
+    },
+    {
+      "number": 472,
+      "text": "Show that the following functions are URM-computable"
+    },
+    {
+      "number": 477,
+      "text": "CH 2"
+    },
+    {
+      "number": 478,
+      "text": "Define the following concepts:"
+    },
+    {
+      "number": 479,
+      "text": "Program standard form: A program P = I1, I2 ,…, IS is in standard form if for every jump instruction J(m, n, q) in P we have q ≤ s+1. 2."
+    },
+    {
+      "number": 480,
+      "text": "Recursion Method: Recursion is a method of defining a function by specifying each of its values in terms of previously defined values, and possibly using other already defined functions."
+    },
+    {
+      "number": 481,
+      "text": "Substitution Method: A common way of manufacturing new functions from old is to substitute functions into other functions, otherwise known as composition of functions."
+    },
+    {
+      "number": 482,
+      "text": "_Show that h(x)=2x is Computable by substitution"
+    },
+    {
+      "number": 483,
+      "text": "_let f (X, y) = x +y, find f(5,4) using recursion"
+    },
+    {
+      "number": 485,
+      "text": "Ch 3"
+    },
+    {
+      "number": 486,
+      "text": "Define the following concepts:"
+    },
+    {
+      "number": 487,
+      "text": "1. Partial recursive functions (Gödel-Kleene): The class R of partial recursive functions is the smallest class of partial functions that contains the basic functions 0, x+1, ⋃ 𝑛 𝑖 and is closed under the operations of substitution, recursion and minimalization."
+    },
+    {
+      "number": 488,
+      "text": "2. Primitive recursive functions: The class PR of primitive recursive functions is the smallest class of functions that contains the basic functions 0, x+1, ⋃ 𝑛 𝑖 and is closed under the operations of substitution and recursion. Primitive recursive predicate is one whose characteristic function is primitive recursive."
+    },
+    {
+      "number": 489,
+      "text": "3. Turing-computable functions: A partial function is Turing-computable if there is a Turing machine that computes it. The class of all Turing- computable functions is denoted TC."
+    },
+    {
+      "number": 491,
+      "text": "Examine the ways in which the productions apply to the given strings:"
+    },
+    {
+      "number": 492,
+      "text": "S1bs2aas3b---s3abs1    Apply to the string: babaabbaab"
+    },
+    {
+      "number": 493,
+      "text": "as1bs2----s2as2a  Apply to the string: abba"
+    },
+    {
+      "number": 494,
+      "text": "abs1baas2---s2aas2  Apply to the string: aabbbaaba"
+    },
+    {
+      "number": 496,
+      "text": "ch4"
+    },
+    {
+      "number": 497,
+      "text": "Define the following concepts:"
+    },
+    {
+      "number": 498,
+      "text": "1. Denumerable set: A set X is denumerable if there is a bijection 𝑓 : 𝑋 → 𝑁."
+    },
+    {
+      "number": 499,
+      "text": "2. Enumeration: An enumeration of a set 𝑋 is a surjection 𝑔 : 𝑁 → 𝑋,"
+    },
+    {
+      "number": 500,
+      "text": "this is often represented by writing {𝑥0,𝑥1,𝑥2, . . .}. It is an enumeration without repetitions if 𝑔 is injective. \n3. Effectively Denumerable set: A se 𝑋 is effectively denumerable if there is a bijection 𝑓 : 𝑋 → 𝑁. such that both 𝑓 and 𝑓−1 are effectively computable functions."
+    },
+    {
+      "number": 503,
+      "text": "Let P is a program with instructions"
+    },
+    {
+      "number": 504,
+      "text": "T(1,3),"
+    },
+    {
+      "number": 505,
+      "text": "S(4),"
+    },
+    {
+      "number": 506,
+      "text": "Z(6)."
+    },
+    {
+      "number": 507,
+      "text": "Find γ(P) ??"
+    },
+    {
+      "number": 508,
+      "text": "Find"
+    },
+    {
+      "number": 509,
+      "text": "(a)   β( J(3, 4, 2) )"
+    },
+    {
+      "number": 510,
+      "text": "(b)   β-1( 503 )"
+    },
+    {
+      "number": 512,
+      "text": "Ch 5"
+    },
+    {
+      "number": 513,
+      "text": "Define the following concepts"
+    },
+    {
+      "number": 514,
+      "text": "Universal program: Universal program is an Operating system (interpreter) that executes compiled (coded) programs."
+    },
+    {
+      "number": 515,
+      "text": "universal function.\nA universal function is a computable function that can simulate any other computable function when given its index and input"
+    },
+    {
+      "number": 516,
+      "text": "explain the meaning of the expression"
+    },
+    {
+      "number": 517,
+      "text": "takes the index of a program and an input , and behaves the same as the computable function applied to ."
+    },
+    {
+      "number": 519,
+      "text": "Ch 6"
+    },
+    {
+      "number": 520,
+      "text": "Define the following concepts:"
+    },
+    {
+      "number": 521,
+      "text": "1. Partially Decidable Predicates:\nA predicate is partially decidable if the partial characteristic function given by"
+    },
+    {
+      "number": 523,
+      "text": "is computable. If is partially decidable, any algorithm for computing is called a partial decision procedure for ."
+    },
+    {
+      "number": 525,
+      "text": "2. Sturm theorem:"
+    },
+    {
+      "number": 526,
+      "text": "Let be a real polynomial, and let be the sequence of real polynomials given by:"
+    },
+    {
+      "number": 527,
+      "text": "a)"
+    },
+    {
+      "number": 528,
+      "text": "b) (the derivative of )"
+    },
+    {
+      "number": 529,
+      "text": "c) for , there is a polynomial such that"
+    },
+    {
+      "number": 531,
+      "text": "with and"
+    },
+    {
+      "number": 533,
+      "text": "d)"
+    },
+    {
+      "number": 534,
+      "text": "A real number denote by the number of sign changes in the sequence"
+    },
+    {
+      "number": 536,
+      "text": "(ignoring zeros)."
+    },
+    {
+      "number": 537,
+      "text": "Suppose that are real numbers that are not zeros of and ,\nThen the number of zeros of in the interval is"
+    },
+    {
+      "number": 539,
+      "text": "Ch 7"
+    },
+    {
+      "number": 540,
+      "text": "1-Define the extent of a predicate ."
+    },
+    {
+      "number": 541,
+      "text": "The extent of a predicate is the set"
+    },
+    {
+      "number": 543,
+      "text": "When is a set called a recursive set?"
+    },
+    {
+      "number": 544,
+      "text": "A set is recursive iff its characteristic function is computable\n(or equivalently, the predicate “” is decidable)."
+    },
+    {
+      "number": 545,
+      "text": "3_Give one example of a recursive set."
+    },
+    {
+      "number": 546,
+      "text": "The set of even numbers is recursive because the predicate\n“ is even” is decidable."
+    },
+    {
+      "number": 547,
+      "text": "4_Difference between recursive and r.e. sets."
+    },
+    {
+      "number": 548,
+      "text": "Recursive set: membership is always decidable (halts in all cases)."
+    },
+    {
+      "number": 549,
+      "text": "set: membership may halt if , but may run forever if ."
+    },
+    {
+      "number": 551,
+      "text": "last exams"
+    }
+  ],
+  "tables": [
+    {
+      "number": 1,
+      "rows": [
+        [
+          "8",
+          "4",
+          "2",
+          "0",
+          "0",
+          ".."
+        ]
+      ]
+    }
+  ]
+}

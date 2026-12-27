@@ -1,0 +1,66 @@
+[
+  {
+    "number": 1,
+    "text": "Computability theory  (CS 6111)\nComputer Science Premaster\nBy\nAssistant. Prof. Dr. Taher T. Hamza\nFaculty of Computer and Info, \nMansoura University\nAssistant. ProfDr.Mohamed A. El-dosuky\nFaculty of Computer and Info, \nMansoura University\nMansoura University\nFaculty of Computer and Information\nDepartment of Computer Science\nFirst Semester 2020-2021"
+  },
+  {
+    "number": 2,
+    "text": ""
+  },
+  {
+    "number": 3,
+    "text": "Many-one reducibility\nThe set A is many-one reducible (abbreviated m-\nreducible) to the set B if there is a total computable \nfunction f such that for all x\nx ∈A ifff(x) ∈B.\nWe shall write this A ≤mB\nExample : In chapter VI we showed that K is m-\nreducible to each of the following sets:\n{x: φx= 0}\n{x: c ∈Wx}"
+  },
+  {
+    "number": 4,
+    "text": "Theorem\n"
+  },
+  {
+    "number": 5,
+    "text": "many-one equivalent\nThe sets A and B are many-one equivalent \n(abbreviated m-equivalent)\nif A ≤m B and B ≤m A. We write this A ≡m B.\nMany-one equivalent satisfies :\nReflexivity (A ≡m A)\nSymmetry (if A ≡m B,   then B ≡m A)\nTransitivity (if A ≡m B and B ≡m C,   then A ≡m C)"
+  },
+  {
+    "number": 6,
+    "text": "m-degree\nAn m-degree is an equivalence class of sets under the \nrelation ≡m; i.e. it is any class of sets of the form dm(A) \nfor some set A.\nLet a, b be m-degrees.\na ≤m b if there are A ∈a and B∈b such that A ≤m B,\na <m b if a ≤m b but a ≠b.\nThe relation <mis a partial ordering of m-degrees"
+  },
+  {
+    "number": 7,
+    "text": "Theorem\n"
+  },
+  {
+    "number": 8,
+    "text": "Theorem\nThis structure is known as an upper semi-lattice"
+  },
+  {
+    "number": 9,
+    "text": "m-complete\nA set is m-complete if it is r.e. and any r.e. set is m-\nreducible to it\nK is m-complete\nAny m-complete set is creative.\nCreative sets are m-complete.  (MyhillTheorem )"
+  },
+  {
+    "number": 10,
+    "text": "Unlimited Register Machine with Oracle (URMO)\nThe URMO is like the URM in all respects except that \nit can recognize a fifth kind of instruction O(n) for \nevery n ≥ 1. \nThe instruction O(n) is called an oracleinstruction.\nTo be able to obey oracle instructions the URMO must \nbe linked to an oracle, which supplies values of some \ngiven function x on demand.\n"
+  },
+  {
+    "number": 11,
+    "text": "Unlimited Register Machine with Oracle (URMO)\n"
+  },
+  {
+    "number": 12,
+    "text": "URMO-computable (relative computability)\n"
+  },
+  {
+    "number": 13,
+    "text": "Theorem \n"
+  },
+  {
+    "number": 14,
+    "text": "The relativiseds-m-n theorem\n"
+  },
+  {
+    "number": 15,
+    "text": "Turing reducibility and Turing degrees\n"
+  },
+  {
+    "number": 16,
+    "text": "Theorem \n"
+  }
+]

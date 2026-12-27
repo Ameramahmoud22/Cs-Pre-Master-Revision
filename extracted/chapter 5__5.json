@@ -1,0 +1,46 @@
+[
+  {
+    "number": 1,
+    "text": "Computability theory\n(CS 6111)\nComputer Science Premaster\nBy\nMansoura University\nFaculty of Computer and Information\nDepartment of Computer Science\nFirst Semester 2020-2021"
+  },
+  {
+    "number": 2,
+    "text": "5\nUniversal programs"
+  },
+  {
+    "number": 3,
+    "text": "Universal functions and universal programs\nUniversal programs are programs that in a sense embody all other programs.\n\nConsider the following function:\n\tψ(x,y) ≈ x(y) \n\n The function ψ embodies all the unary computable \n    functions 0, 1, … .\n\n For any particular m, the function g given by g(y)= ψ(m,y) \n    is the computable function m \n\n Hence ψ is the universal function for unary computable functions."
+  },
+  {
+    "number": 4,
+    "text": "Definition\nThe universal function for n-ary computable functions is the (n+1)-ary function ψU defined by:\n\n ψU (e,x1,………, xn) = e    (x1,………, xn)\n\nAny program P that computes ψU would appear to embody all other programs and called universal program.\n(n)\n(n)\n(n)"
+  },
+  {
+    "number": 5,
+    "text": "Theorem proof\nFor each n, the universal function ψU  is computable.\n\nInformal Proof:\n\ne: an index (Pe : means program P with the code number e) \nc: the configuration code of current configuration.\nσ: the current state of URM.\n j: the next step of URM.\n t: number of steps of URM.\n x: the input.\n π: π(m,n) = 2m(2n+1)\nπ1: π1(x) = (x+1)\nπ2: π2(x) = ½((x+1)/2 π 1(x) -1)\nΠ: the product\n(n)"
+  },
+  {
+    "number": 6,
+    "text": "Theorem proof cont.\nAn informal procedure for computing ψU (e,x):\n\nDecode the number e and write out the program Pe. \nNow trace the computations Pe(x) step by step, at each step writing down the configuration of the registers and the next instruction to be obeyed. \nIf and when this computation stops, then the required value ψU (e,x) is the number currently in R1. \n\nBy Church’s thesis: we conclude that ψU (e,x) is computable.\n(n)\n(n)\n(n)"
+  },
+  {
+    "number": 7,
+    "text": "Theorem proof cont.\nThe plan of formal proof shows that the proof depends on \ntwo steps.\nShow how to use a single number σ to code the current situation during the computation.\nShow that there is a computable function expressing the dependence of σ on\ne\nProgram number\nx\nInput\nt\nNumber of steps\nThe current configuration can be specified by single number c as:\n \nc = 2r13r2…. = Π  Piri"
+  },
+  {
+    "number": 8,
+    "text": "Theorem proof cont.\nNow c, j, σ during the configuration can be expressed by:\n\n(1)        cn(e, x, t) = the configuration after t steps of  Pe(x) have been   \tcompleted (the final configuration if Pe(x)↓ in t).\n\n\t\t           the number of the next instruction for Pe(x) \n\t\t           when t steps have been completed.\n\t\t\t\t        if Pe(x) has not stopped after t or \n(2)\tjn(e, x, t) =      \t\t        fewer steps.\n\n\t\t           0\t\t       if Pe(x)↓ in t or fewer steps. \n\n(3)\tσn(e, x, t) = the state of the computation Pe(x) after t steps\n\t\t  = π(cn(e, x, t), jn(e, x, t))"
+  },
+  {
+    "number": 9,
+    "text": "Kleene’s normal form theorem\nThere is a total computable function U(x) and for each n ≥ 1 \na decidable predicate Tn(e, x, z) such that \n\n\t\t(a) e (x)  is defined if and only if z Tn(e, x, z),\n\t\t(b) e (x) ≈ U(μz Tn(e, x, z))\n\nProof:\nWe need to search for a pair of numbers y, t such that Sn(e, x, y, t).\nWe have the μ-operator that enables us to search for single number.\nTo use  μ-operator to search for pairs of numbers we use number z as coding for the pair (z)1, (z)2.  \n\nAs z runs through N, the pair ((z)1, (z)2) runs through N x N.\nThen:    Tn(e, x, z) ≡ Sn(e, x, (z)1, (z)2).\n(n)\n(n)"
+  },
+  {
+    "number": 10,
+    "text": "Kleene’s normal form theorem (proof cont.)\nFor (a):\nSuppose that e is defined then there are y, t such that Sn(e, x, y, t), so putting z = 2y3t we have Tn(e, x, z).\n\nConversely, if there is z such that Tn(e, x, z), then from the definition of Tn, Pe(x)↓; we find that e(x) is defined.\n\nFor (b):\nFrom the definition of Tn we find that e (x) is defined, then for any z such that Tn(e, x, z), we have e(x) = (z)1.\nSo, if we put U(z) = (z)1 then\n\t\t\te (x) ≈ U(μz Tn(e, x, z))\n(n)\n(n)\n(n)\n(n)\n(n)"
+  },
+  {
+    "number": 11,
+    "text": "Applications of the universal program…\nNow we will see other applications on universal functions.\n\n(a) Combining x and y to form the product x y\n\n(b) Forming the union Wx U Wy from Wx and Wy"
+  }
+]

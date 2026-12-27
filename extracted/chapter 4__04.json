@@ -1,0 +1,62 @@
+[
+  {
+    "number": 1,
+    "text": "Computability theory  \n(CS 6111)\nComputer Science Premaster\nBy\nAssistant. Prof. Dr. Taher T. Hamza\nFaculty of Computer and Info, \nMansoura University\nAssistant. ProfDr.Mohamed A. El-dosuky\nFaculty of Computer and Info, \nMansoura University\n"
+  },
+  {
+    "number": 2,
+    "text": ""
+  },
+  {
+    "number": 3,
+    "text": "Numbering programs\nA set X is denumerableif there is a bijectivef:Xℕ.\nX = domain\nℕ = Range\nBijective=  fis bijectiveif for every yin Y there \nis exactly one xin Xsuch that f(x) = y. \nA set X is enumerableif there is a surjective g:ℕX.\n"
+  },
+  {
+    "number": 4,
+    "text": "I is effectively denumerable. \nWhere I  is the set of URM instructions\nNow, defining 𝛽−1for   4u +r\n𝛽𝑎𝑛𝑑𝛽−1are effectively computable."
+  },
+  {
+    "number": 5,
+    "text": "I is effectively denumerable. \nWhere I  is the set of URM instructions\nNow, defining 𝛽−1for   4u +r\nπ(m,n) = 2m(2n+1) -1\nπ1(x)= (x+1) π2(x)= ½((x+1)/2 π 1(x)-1)\nπ(m,n,q) = π(π(m-1,n-1),q -1) \nζ-1(x) = (π1(π1(x)) + 1, π2(π1(x)) + 1,π2(x) + 1)𝛽𝑎𝑛𝑑𝛽−1are computable."
+  },
+  {
+    "number": 6,
+    "text": "the set P of all URM-programs is effectively denumerable\n"
+  },
+  {
+    "number": 7,
+    "text": "the set P of all URM-programs is effectively denumerable\nτ(a1,..,ak)= 2a1+ 2a1+a2+1+ 2a1+a2+a3+2+..+ 2a1+a2+…+ak+ k-1–1"
+  },
+  {
+    "number": 8,
+    "text": "Example-1\nLet P is a program with instructions \nT(1,3), \nS(4), \nZ(6). \nFind γ(P) ??\nSolution:\nβ(T(1,3)) = 4π(0,2)+2 = 4(20(2x2+1)-1)+2 = 18\nβ(S(4))    = 4x3+1  = 13\nβ(Z(6))    = 4x5+0  = 20\nγ(P) = 218+ 232+ 253–1\n= 9007203549970431"
+  },
+  {
+    "number": 9,
+    "text": "Example-2\nFind P4127\nSolution:\n4127 = 25+ 212 –1\nso P4127is a program with two instructions I1,I2\n( I1)= 5 = 4×1+ 1\n( I2)=12 –5 –1=6 =4×1+2 = 4(1,0)+2\nI1= S(2) and I2= T(2,1)\nSo P4127 is\nS(2) \nT(2,1)\n4128 = 1000000100000 \nbinary"
+  },
+  {
+    "number": 10,
+    "text": "Take home exercise \nFind \n(a)   β( J(3, 4, 2) )\n(b)   β-1( 503 )\n(c)   The code of the following program :\nT(3, 4),  S(3),  Z(1)\n(d)   P100"
+  },
+  {
+    "number": 11,
+    "text": "Numbering computable functions\nDefinition:\nFor each a     ℕ, and n ≥ 1:\nThe symbol a is used to represent the code or index of a function.\n\n"
+  },
+  {
+    "number": 12,
+    "text": "Diagonal method \nDiagonal method is a method used to construct a total function fwhere fisn’t computable.\nThe previous theorem is an example of diagonal method. \nThe function fis constructed by taking the diagonal entries on the table (circled).\nThus f(n)is differs from øn(n) for each n.\nWhere the function øn(m) is not defined.\n"
+  },
+  {
+    "number": 13,
+    "text": "there is a total unary function that is not computable\n"
+  },
+  {
+    "number": 14,
+    "text": "s-m-n theorem (Parameterization Theorem)\nFor each m, n  ≥ 1 there is a total computable (m + 1)-aryfunction \nSm n(e, x) such that\nProof:\nFor any i≥ 1 let Q(i,x) be the subroutine that replace the current contents of \nRiby x\nZ(i)\nS(i)\n.\n.\nS(i) \nx times"
+  },
+  {
+    "number": 15,
+    "text": "s-m-n theorem (proof cont.)\nThen for fixed m,ndefine Sm n(e, x) to be the code number of the following \nprogram: \nFrom this explicit definition, and effectiveness of γand γ-1, we get Sm nis \neffectively computable.\nHence, by Church’s thesis Sm nis computable.\n"
+  }
+]

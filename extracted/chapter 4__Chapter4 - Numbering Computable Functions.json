@@ -1,0 +1,122 @@
+[
+  {
+    "number": 1,
+    "text": "C H A P T E R  4\nNumbering Computable \nFunctions\nStudy & presentation guide · based on N. J. Cutland, Computability: An \nIntroduction to Recursive Function Theory\nπ ζ τ β γ φ"
+  },
+  {
+    "number": 2,
+    "text": "What we will cover\n1\nThe big idea\nPrograms become numbers — and \nnumbers become programs\n2\nThe URM\nRegisters and the four instructions\n3\n§1 Numbering programs\nπ, ζ, τ, β, γ with worked examples\n4\n§2 Numbering functions\nφa, Wa, Ea — every function gets an \nindex\n5\n§3 The diagonal method\nA total function that is not \ncomputable\n6\n§4 The s-m-n theorem\nHard-wiring inputs into a program\n2"
+  },
+  {
+    "number": 3,
+    "text": "The big idea: programs are numbers\nEvery URM program can be turned into one natural number — its code (Gödel number) — and every natural \nnumber turns back into exactly one program. Both directions are mechanical.\nProgram P\nT(1,3)\nS(4)\nZ(6)\nγ\nCode number γ(P)\n9 007 203\n549 970 431\nγ−1\nBoth directions are effective — so “the n-th program” makes sense.\nWhy we care\n1\nPrograms become data: one program can take \nanother (its number) as input — the universal \nprogram (Ch. 5) and the halting problem (Ch. 6).\n2\nCountably many programs ⇒ countably many \ncomputable functions — but uncountably many \nfunctions ℕ → ℕ.\n3\nA list φ0, φ1, φ2, … of all computable functions \npowers the diagonal method and s-m-n.\n3Idea URM π ζ τ β γ φ Diagonal s-m-n Review"
+  },
+  {
+    "number": 4,
+    "text": "Background: the Unlimited Register Machine\nr1\nR1\nr2\nR2\nr3\nR3\nr4\nR4\nr5\nR5\nr6\nR6\n…\nRegisters hold natural numbers. A \nprogram is a finite list I1, …, Is.\nZ E R O\nZ(n)\nrn := 0\nS U C C E S S O R\nS(n)\nrn := rn + 1\nT R A N S F E R\nT(m, n)\nrn := rm\nJ U M P\nJ(m, n, q)\nif rm = rn go to Iq, else go \nto the next instruction\nIndices m, n, q ≥ 1.  Input x1, …, xn goes in R1, …, Rn (all other registers 0); the output is read from R1 when the program stops.\n4Idea URM π ζ τ β γ φ Diagonal s-m-n Review"
+  },
+  {
+    "number": 5,
+    "text": "§1\nNumbering programs\nTurning every URM program into a natural number — and back again\nIdea URM π ζ τ β γ φ Diagonal s-m-n Review"
+  },
+  {
+    "number": 6,
+    "text": "Three definitions\n1\nDenumerable\nThere is a bijection f : X → ℕ — one-\nto-one and onto.\n2\nEnumeration\nA surjection g : ℕ → X, written X = {x0, \nx1, x2, …} with xn = g(n). Repetitions are \nallowed.\nX is denumerable ⇔ it can be \nenumerated without repetition.\n3\nEffectively denumerable\nA bijection f : X → ℕ where both f and \nf−1 are effectively computable — a \nmechanical procedure each way.\nGoal\nShow that the set of all instructions and the set 𝒫 of all programs are effectively denumerable — built up in five steps.\n6Idea URM π ζ τ β γ φ Diagonal s-m-n Review"
+  },
+  {
+    "number": 7,
+    "text": "Building the numbering in five steps\nπ\nS T E P  1\nPairs\nℕ × ℕ → ℕ\n2m(2n + 1) − 1\nζ\nS T E P  2\nTriples\nℕ+ × ℕ+ × ℕ+ → ℕ\nbuilt from π\nτ\nS T E P  3\nSequences\n⋃kℕk → ℕ\ngaps between 1-bits\nβ\nS T E P  4\nInstructions\ninstructions → ℕ\nkind = remainder mod 4\nγ\nS T E P  5\nPrograms\n𝒫 → ℕ\nτ of the β codes\nResult:  P = I1, …, Is ⇒ γ(P) = τ(β(I1), …, β(Is))\n7Idea URM π ζ τ β γ φ Diagonal s-m-n Review"
+  },
+  {
+    "number": 8,
+    "text": "Step 1 — Pairs (π)\nπ(m, n) = 2m(2n + 1) − 1\nWhy we need it\nT(2, 5) holds two numbers. π packs any two numbers into one \n— and we can always unpack them.\nDecoding — the inverse π−1\nAdd 1, then write x + 1 = 2m × (odd number)\nm = the power of 2,   odd number = 2n + 1\nExample\nEncode:  π(2, 5) = 22 × (2 × 5 + 1) − 1 = 43\nDecode:  π−1(43)\n43 + 1 = 44 = 22 × 11\n⇒ m = 2,   2n + 1 = 11  ⇒ n = 5\nπ−1(43) = (2, 5)\nCheck:  22 × 11 − 1 = 43  ✓\n8Idea URM π ζ τ β γ φ Diagonal s-m-n Review\nDefinition Pairing function π: turns two numbers (m, n) into one number, in a way we can always undo."
+  },
+  {
+    "number": 9,
+    "text": "Step 2 — Triples (ζ)\nζ(m, n, q) = π( π(m − 1, n − 1), q − 1 )\nInverse\nζ−1(x) = ( π1(π1(x)) + 1,  π2(π1(x)) + 1,  π2(x) + 1 )\nWhy the “− 1”s?\nJ(m, n, q) has three numbers but π \ntakes two. Registers start at 1, π \nstarts at 0 — so subtract 1 first, add \nit back when decoding.\nDecode 1,703,935\nπ−1 gives (17, 6)\nπ−1(17) gives (1, 4)\n(1, 4, 6) + 1 each  ⇒ J(2, 5, 7) ✓\nEncode J(2, 5, 7)\nζ(2, 5, 7) = π(π(1, 4), 6)\nπ(1, 4) = 21 × 9 − 1 = 17\nπ(17, 6) = 217 × 13 − 1 = 1,703,935\n9Idea URM π ζ τ β γ φ Diagonal s-m-n Review\nDefinition Triple function ζ: turns three numbers (m, n, q) into one number, by using π twice. We need it for J(m, n, q)."
+  },
+  {
+    "number": 10,
+    "text": "Step 3 — Finite sequences (τ)\nτ(a1, …, ak) = 2a1 + 2a1+a2+1 + 2a1+a2+a3+2 + … + 2a1+…+ak+k−1 − 1\nInverse — uses unique binary form\nGiven x, write  x + 1 = 2b1 + 2b2 + … + 2bk\nwith  0 ≤ b1 < b2 < … < bk\nthen  a1 = b1,  ai+1 = bi+1 − bi − 1\nIntuition\nFirst number = first power. Each next number = this power − \nprevious power − 1.\nExample\nEncode  τ(2, 1, 3)\n= 22 + 22+1+1 + 22+1+3+2 − 1 = 4 + 16 + 256 − 1 = 275\nDecode  275\n276 = 22 + 24 + 28 ⇒ b = (2, 4, 8)\na = (2,  4−2−1,  8−4−1) = (2, 1, 3) ✓\n10Idea URM π ζ τ β γ φ Diagonal s-m-n Review\nDefinition Sequence function τ: turns a list of any length (a1, …, ak) into one number, using powers of 2."
+  },
+  {
+    "number": 11,
+    "text": "Step 4 — Instructions (β)\nInstruction β(instruction) mod 4\nZ(n) 4(n − 1) 0\nS(n) 4(n − 1) + 1 1\nT(m, n) 4π(m − 1, n − 1) + 2 2\nJ(m, n, q) 4ζ(m, n, q) + 3 3\nDecoding β−1(x)\nDivide:  x = 4u + r,  0 ≤ r < 4\nr = 0  ⇒ Z(u + 1)\nr = 1  ⇒ S(u + 1)\nr = 2  ⇒ T(π1(u) + 1, π2(u) + 1)\nr = 3  ⇒ J(m, n, q), (m, n, q) = ζ−1(u)\nExample — T(2, 5) and back\nβ(T(2, 5)) = 4 × π(1, 4) + 2 = 4 × (21 × 9 − 1) + 2 = 4 × 17 + 2 = 70\nBack:  70 = 4 × 17 + 2  ⇒ r = 2, so it is T  ⇒ 17 + 1 = 18 = 21 × 9  ⇒ π−1(17) = (1, 4)\n⇒ add 1 to each:  (m, n) = (2, 5)  ⇒ T(2, 5)  ✓\n11Idea URM π ζ τ β γ φ Diagonal s-m-n Review\nDefinition Instruction code β: gives every URM instruction its own number. The remainder mod 4 tells the type (Z, S, T, J)."
+  },
+  {
+    "number": 12,
+    "text": "Step 5 — Programs (γ)\nTheorem 1.3   The set 𝒫 of all programs is effectively denumerable.\nP = I1, …, Is ⇒ γ(P) = τ( β(I1), β(I2), …, β(Is) )\nProof idea\nβ and τ are bijections, so their composition γ is a bijection. \nβ, τ and their inverses are effectively computable, so γ and \nγ−1 are too.\nNotation\nγ(P) is the code (Gödel) number of P.\nPn = γ−1(n) is “the n-th program”.\nm ≠ n ⇒ Pm ≠ Pn as programs — though they may compute the \nsame function.\n12Idea URM π ζ τ β γ φ Diagonal s-m-n Review\nDefinition Program code γ(P): the Gödel number of a program, τ of the β-codes of its instructions.  Pn = the program whose code is n."
+  },
+  {
+    "number": 13,
+    "text": "Worked example A — encode a program\nP =\nT(1,2) 10\nZ(1) 0\nS(1) 1\nβ(T(1,2)) = 4 × π(0, 1) + 2 = 4 × 2 + 2 = 10\nβ(Z(1)) = 4 × 0 = 0,     β(S(1)) = 4 × 0 + 1 = 1\nβ(J(1,1,5)) = 4 × ζ(1,1,5) + 3 = 4 × π(0, 4) + 3 = 4 × 8 + 3 = 35\nγ(P) = τ(10, 0, 1, 35)\n= 210 + 210+0+1 + 211+1+1 + 213+35+1 − 1\n= 210 + 211 + 213 + 249 − 1\nγ(P) = 562 949 953 432 575\n13\nJ(1,1,5) 35\nWhatever x is, R1 ends as 1 and J(1,1,5) \nstops: f(x) = 1\nIdea URM π ζ τ β γ φ Diagonal s-m-n Review"
+  },
+  {
+    "number": 14,
+    "text": "Worked example B — decode P4127\n4127 + 1 = 4128 = 25 + 212\nb = (5, 12)  ⇒ 2 instructions\na1 = 5,   a2 = 12 − 5 − 1 = 6\nβ(I1) = 5 = 4 × 1 + 1\nr = 1  ⇒ S(1 + 1) = S(2)\nβ(I2) = 6 = 4 × 1 + 2\nr = 2, u = 1, π−1(1) = (1, 0)  ⇒ T(2, 1)\nP4127 =\nS(2)\nT(2,1)\nPuts 1 in R2, then copies it to R1.\n14Idea URM π ζ τ β γ φ Diagonal s-m-n Review"
+  },
+  {
+    "number": 15,
+    "text": "§2\nNumbering computable \nfunctions\nEvery natural number a is the index of a function φa\nIdea URM π ζ τ β γ φ Diagonal s-m-n Review"
+  },
+  {
+    "number": 16,
+    "text": "Indices: φa, Wa and Ea\nφ(n) a\nthe n-ary function computed by Pa\nW(n) a\nits domain — the inputs where Pa\nhalts\nE(n) a\nits range — the outputs it produces\nFor unary functions drop the “(1)”: φa, Wa, Ea. The number a is called an index of the function.\nTwo examples\nP1 = S(1) adds 1  ⇒ φ1(x) = x + 1,   φ1(5) = 6,   W1 = ℕ,   E1 = {1, 2, 3, …}\nA program for x / 2 halts only on even x (on 5 it loops forever)  ⇒ W = {0, 2, 4, …},   E = ℕ\n16Idea URM π ζ τ β γ φ Diagonal s-m-n Review\nDefinition φa is the function computed by the program Pa. The number a is called an index of that function."
+  },
+  {
+    "number": 17,
+    "text": "Every computable function is on the list\n1 On the list\nIf f is computable, some program P computes it, so f = φa\nwith a = γ(P). The list φ0, φ1, φ2, … contains every unary \ncomputable function.\n2 Many times\nP0 = Z(1) and P2 = Z(1), Z(1) are different programs, but both \ncompute 0. So one function can have many indices.\nTheorem 2.3\n𝒞n, the set of n-ary computable functions, is denumerable.\nRemove repetitions from φ(n) 0, φ(n) 1, … :\nf(0) = 0\nf(m+1) = μz ( φz ≠ φf(0), …, φz ≠ φf(m) )\nf(m+1) is the smallest index of a function not already \nlisted.\nCaveat: there is no general way to test whether two \nprograms compute the same function — so f is not \neffectively computable.\n17Idea URM π ζ τ β γ φ Diagonal s-m-n Review\nDefinition Denumerable: the elements of a set can be listed as x0, x1, x2, …, so each element gets a natural number."
+  },
+  {
+    "number": 18,
+    "text": "§3\nThe diagonal method\nA total function that no program computes\nIdea URM π ζ τ β γ φ Diagonal s-m-n Review"
+  },
+  {
+    "number": 19,
+    "text": "The diagonal method — 1. The list\n19Idea URM π ζ τ β γ φ Diagonal s-m-n Review\nProgram Function x = 0 1 2 3\nP0 = Z(1) φ0(x) = 0 0 0 0 0\nP1 = S(1) φ1(x) = x + 1 1 2 3 4\nP2 = Z(1), Z(1) φ2(x) = 0 0 0 0 0\nP3 = T(1,1) φ3(x) = x 0 1 2 3\n… and it goes on forever: φ4, φ5, φ6, …\nThe list has them all\nEvery computable function has a program, and \nevery program has a number. So every \ncomputable function is somewhere in φ0, φ1, φ2, \n…\nThe question\nIs there a function that is NOT in this list?\nDefinition Computable function: a function that some URM program computes. So every computable function is φn for some n."
+  },
+  {
+    "number": 20,
+    "text": "The diagonal method — 2. Build g\n20Idea URM π ζ τ β γ φ Diagonal s-m-n Review\nProgram Function x = 0 1 2 3\nP0 φ0(x) = 0 0 0 0 0\nP1 φ1(x) = x + 1 1 2 3 4\nP2 φ2(x) = 0 0 0 0 0\nP3 φ3(x) = x 0 1 2 3\ng 1 3 1 4\ng(n) = φn(n) + 1\ng(0) = φ0(0) + 1 = 0 + 1 = 1\ng(1) = φ1(1) + 1 = 2 + 1 = 3\ng(2) = φ2(2) + 1 = 0 + 1 = 1\ng(3) = φ3(3) + 1 = 3 + 1 = 4\nIf φn(n) never stops, we just set g(n) = 0.\nThe orange cells run along the diagonal, so this is called the diagonal method.\nDefinition Diagonal method: build a new function from the diagonal values φn(n), changed so it differs from every φn."
+  },
+  {
+    "number": 21,
+    "text": "The diagonal method — 3. g is not in the list\n21Idea URM π ζ τ β γ φ Diagonal s-m-n Review\nCompare At input g gives φn gives Same?\ng  vs  φ0 0 1 0 No\ng  vs  φ1 1 3 2 No\ng  vs  φ2 2 1 0 No\ng  vs  φ3 3 4 3 No\ng  vs  φn n φn(n) + 1 φn(n) No\nWhy it always works\nAt input n, g is always one more than φn.\nSo g can never be the same function as φn, \nfor any n.\ng is not in the list  ⇒ no program computes g  ⇒ g is not computable.\nDefinition Non-computable function: a function that no URM program computes, so it is not φn for any n."
+  },
+  {
+    "number": 22,
+    "text": "§4\nThe s-m-n theorem\nFixing some inputs gives a new program — computably\nIdea URM π ζ τ β γ φ Diagonal s-m-n Review"
+  },
+  {
+    "number": 23,
+    "text": "s-m-n — 1. Fix one input\n23Idea URM π ζ τ β γ φ Diagonal s-m-n Review\nFix x New function of y Try y = 5\nx = 1 1 + y 6\nx = 2 2 + y 7\nx = 3 3 + y 8\n… … …\nEach one is a program\n1 + y, 2 + y, 3 + y are all computable. So each has a \nprogram, and each program has a number:\nk(1), k(2), k(3), …\nWhat s-m-n says\nWe can compute that number k(x) from x.\nNext: we build the program for x = 3.\nDefinition s-m-n theorem: fix some inputs of a computable function, and the number of the new program can be computed from the fixed values."
+  },
+  {
+    "number": 24,
+    "text": "s-m-n — 2. The program for x = 3\n24Idea URM π ζ τ β γ φ Diagonal s-m-n Review\nProgram Q3\nT(1,2) move y to R2\nZ(1) clear R1\nS(1) ×3 put 3 in R1\nF run f on (3, y)\nQ3 = the instructions of f, with 3 short steps in front.\nRun it on y = 5\nstart R1 = 5,  R2 = 0\nT(1,2) R1 = 5,  R2 = 5\nZ(1), S(1) ×3 R1 = 3,  R2 = 5\nF 3 + 5 = 8\nWhy it matters\nWe never run f to build Q3, we only add instructions in front. So its \nnumber k(3) = γ(Q3) can be computed for any x."
+  },
+  {
+    "number": 25,
+    "text": "s-m-n — 3. The theorem\n25Idea URM π ζ τ β γ φ Diagonal s-m-n Review\nf(x, y)  ≃ φk(x)(y)\nRead it with our numbers\nf(3, 5) = 3 + 5 = 8\nφk(3)(5) = run Q3 on 5 = 8\nSame result  ✓\nWhat is k(x)?\nk(x) is the number of the program Qx.\nWe only write instructions in front of f, we never run f. So \nk(x) can always be computed.\nGeneral version (fix m inputs, keep n): φ(m+n) e(x, y) ≃ φ(n) s(e, x)(y). Same idea, more inputs.\nDefinition f(x) ≃ g(x): both give the same result, or both are undefined.   k(x): the index (program number) of the new program."
+  },
+  {
+    "number": 26,
+    "text": "One-page summary\nSymbol Formula / meaning\nπ(m, n) 2m(2n + 1) − 1  — pairs ℕ × ℕ → ℕ\nπ1(x), π2(x) exponent of 2 in x + 1;  ½((x + 1)/2π1(x) − 1)\nζ(m, n, q) π(π(m − 1, n − 1), q − 1)  — triples\nτ(a1, …, ak) 2a1 + 2a1+a2+1 + … + 2a1+…+ak+k−1 − 1  — sequences\nβ Z(n) ↦ 4(n−1),  S(n) ↦ 4(n−1)+1,  T(m,n) ↦ 4π(m−1,n−1)+2,  J(m,n,q) ↦ 4ζ(m,n,q)+3\nγ(P) τ(β(I1), …, β(Is))  — programs\nPn γ−1(n), the program with code n\nφa, Wa, Ea function computed by Pa; its domain; its range\nThm 2.3 𝒞n is denumerable\nThm 2.4 a total non-computable function exists (diagonal method)\ns-m-n φ(m+n) e(x, y) ≃ φ(n) s(e,x)(y),  s total computable\n26Idea URM π ζ τ β γ φ Diagonal s-m-n Review"
+  },
+  {
+    "number": 27,
+    "text": "Try it yourself\nQuestion Answer\nβ(J(3, 4, 2)) 3 × 229 − 1\nβ−1(503) J(2, 1, 32)\nβ−1(703) J(1, 3, 6)\nγ(T(3,4), S(3), Z(1)) 2110 + 2120 + 2121 − 1\nP100 Z(1), S(1), T(1,1), Z(1)\nτ(1, 0, 2) 37\nτ−1(20) (0, 1, 1)\n27Idea URM π ζ τ β γ φ Diagonal s-m-n Review"
+  },
+  {
+    "number": 28,
+    "text": "T A K E A W A Y\nPrograms are numbers\nSo we can list them, diagonalise against them and transform them. Next: \nthe universal program (Ch. 5) and undecidability (Ch. 6).\nπ ζ τ β γ φ\nSource: N. J. Cutland, Computability (Cambridge University Press, 1980), Chapter 4."
+  },
+  {
+    "number": 29,
+    "text": "Σ\nT H E  T E A M\nPresented by\nAN\nAhmed\nNaga\n01\nAE\nAhmed\nEl-Sonbaty\n02\nSN\nShokry\nNagib\n03\nComputability · Chapter 4 · Numbering computable functions"
+  },
+  {
+    "number": 30,
+    "text": "Thank you\nQuestions?\nAhmed Naga   ·   Ahmed El-Sonbaty   ·   Shokry Nagib\nπ ζ τ β γ φ\nReference: N. J. Cutland, Computability: An Introduction to Recursive Function Theory, Chapter 4 (pp. 72–84)."
+  }
+]

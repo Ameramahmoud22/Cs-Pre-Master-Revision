@@ -1,0 +1,58 @@
+[
+  {
+    "number": 1,
+    "text": "Computability theory  (CS 6111)\nComputer Science Premaster\nBy\nAssistant. Prof. Dr. Taher T. Hamza\nFaculty of Computer and Info, \nMansoura University\nAssistant. ProfDr.Mohamed A. El-dosuky\nFaculty of Computer and Info, \nMansoura University\nMansoura University\nFaculty of Computer and Information\nDepartment of Computer Science\nFirst Semester 2020-2021"
+  },
+  {
+    "number": 2,
+    "text": ""
+  },
+  {
+    "number": 3,
+    "text": "Introduction\n Decidability: means that we have a decision before execution.\n A predicate M(x)is said to be decidableif its characteristic function CMis computable.\n1 if  M(x) holds, \n0 if  M(x) doesn’t hold.\n A predicate M(x) is said to be undecidableif its characteristic function                                 \nCMisn’t computable.\n Note that: the following phrases are equal to decidable.\nM(x) is recursively decidable,\nM(x) has recursive decision problem,\nM(x) is solvable,\nM(x) is recursively solvable,\nM(x) is computable.\n An algorithmthat computes the characteristic function is called                                  \na decision procedure for the predicate M(x).\ng(x) = "
+  },
+  {
+    "number": 4,
+    "text": "Introduction\nAny predicate has three cases of decidability\ndecidable\nIn this example, we are asking \nthe question “Is x even?”, and we \nexpect a 1 which represents yes, \nand 0 for no. Since a definite \nanswer is the resulting output, we \nsay that the predicate is \ndecidable. \npartially decidable\nIn this example, Not every \npredicate returns a definite \nanswer, such as the question “‘Is \nthe element z in the set W?”’, a \nconvergent output may not be\nReturned.\nundecidable\nThe undecidable predicates that \nreturn no defined output. When \nits characteristic function is not \ncomputable.\n"
+  },
+  {
+    "number": 5,
+    "text": "Partially decidable predicates \nA predicate M(x) is partially decidable if the characteristicfunction fgiven by\nis partial computable.\npartially solvable, semi-computable, and recursively enumerable.  \n"
+  },
+  {
+    "number": 6,
+    "text": "Undecidableproblems : Example 1\n “x Wx” is undecidable\nWe define a characteristic function f such that\nsuppose that f is computable. We construct a non-computable function g(x) using the \ndiagonalisationmethod such that\nwe will use contradiction\nSuppose g(x) is computable then, \n-Consider the case where g(x) = 0                  -consider the case where g(x) = undefined\nWe find that this is a contradiction.                      Also we find that this is a contradiction.\nSo g(x) is non-computable and also the characteristic function f(x) is non-computable.\nHence, the predicate                 is undecidable. \n"
+  },
+  {
+    "number": 7,
+    "text": "Example 2\nThe Halting Problem\n Proof : the same way\n We define the characteristic function g(x, y) as\n This is equivalent to \n"
+  },
+  {
+    "number": 8,
+    "text": "undecidability of the Zero Function \n"
+  },
+  {
+    "number": 9,
+    "text": "undecidability of the Zero Function, cont. \n"
+  },
+  {
+    "number": 10,
+    "text": "\"x= y\" is undecidable\n"
+  },
+  {
+    "number": 11,
+    "text": "predicate M(x) is partially decidable if and only if there is a \ncomputable function g(x) such that M(x) iffx Domain(g)\n"
+  },
+  {
+    "number": 12,
+    "text": "predicate M(x) is partially decidable if and only if there is a \ndecidable predicate R(x, y) such that M(x) holds iffR(x, y) holds\n"
+  },
+  {
+    "number": 13,
+    "text": "predicate M(x) is partially decidable if and only if there is a \ndecidable predicate R(x, y) such that M(x) holds iffR(x, y) holds\n"
+  },
+  {
+    "number": 14,
+    "text": "Sturm theorem (decidabilityabout zeros of polynomials)\nLet p(x) be a real polynomial, and let p0, p1, …, prbe the \nsequence of real polynomial given by \na)p0= 1\nb)p1=p' (the derivative of p)\nc)for 0< i< r , there is a polynomial qisuch that pi+1= piqi–pi -1\nwith pi +10 and degree(pi +1)< degree(pi)\nd)pr–1= prqr\nA real number c denote by (c) the number of sign changes \nin the sequence p0(c), …, pr(c) (ignoring zeros)\nSuppose that a, b are real numbers that are not zeros of \np(x) and a<b , Then the number of zeros of p(x) in the \ninterval [a, b] is (a) –(b)  ."
+  }
+]

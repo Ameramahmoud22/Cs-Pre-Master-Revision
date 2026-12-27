@@ -1,0 +1,302 @@
+[
+  {
+    "number": 1,
+    "text": "GENERATING COMPUTABLE \nFUNCTIONS\nCHAPTER 2\nPRESENTED BY:\nMENNAMARIAM\nABDULHALEE\nM\nABD EL-HADY"
+  },
+  {
+    "number": 2,
+    "text": "Agenda\n● Goal.\n● The Basic Functions.\n● Joining programs \ntogether.\n● Substitution.\n● Recursion.\n● Minimalisation."
+  },
+  {
+    "number": 3,
+    "text": "1.\nGOAL"
+  },
+  {
+    "number": 4,
+    "text": "Generating Computable Functions\nBuilding Complex Logic from Simple Programs \nProving computability doesn't require writing tedious Unlimited Register Machine \n(URM) programs every time. We can manufacture complex functions by \nmathematically wiring together simple ones ."
+  },
+  {
+    "number": 5,
+    "text": "The Closure Principle: Manufacturing Logic \nWriting raw URM code for every function is highly laborious and tedious. The mathematical \nsolution is Closure: If we establish a set of simple, undeniably computable basic functions, \nand define strict, mathematically sound rules for combining them, any resulting composite \nfunction is automatically proven to be computable. "
+  },
+  {
+    "number": 6,
+    "text": "URM conventions we will use\nInstruction Effect\nZ(n) Set Rn to 0\nS(n) Increase Rn by 1\nT(m,n) Copy Rm to Rn; the source is unchanged\nJ(m,n,q) If Rm = Rn, go to q; otherwise go to the next line\nInput: first n registers. Output: R₁. Halt beyond the final line.\nCutland, Ch. 2, pp. 25-28; URM conventions from Ch. 1"
+  },
+  {
+    "number": 7,
+    "text": "Computable does not mean total\nCOMPUTABLE\nA URM program computes the \nfunction on its domain.\nTOTAL\nThe function is defined for every \ninput tuple.\na ≃ b: the same defined value, or both sides undefined.\nCutland, Ch. 2, Theorem 3.1 and domain note, p. 29"
+  },
+  {
+    "number": 8,
+    "text": "2.\nTHE BASIC FUNCTIONS"
+  },
+  {
+    "number": 9,
+    "text": "The Atomic Units of Computability \nEvery complex architecture begins with these \nfoundational basic functions .\n"
+  },
+  {
+    "number": 10,
+    "text": "A projection, step by step\nU23(4, 7, 9) = 7\nState R₁ R₂ R₃ Next\nInitial 4 7 9 1\nAfter T(2,1) 7 7 9 2: halt\nCheck: what does U34(2,5,8,11) return?\nCutland, Ch. 2, Lemma 1.1(c), p. 25"
+  },
+  {
+    "number": 11,
+    "text": "Build a constant from the basic \nfunctions\nc₃(x) = succ(succ(succ(O(x))))\nPROGRAM\n1 Z(1)\n2 S(1)\n3 S(1)\n4 S(1)\nTRACE FOR INPUT 8\n8 → 0 → 1 → 2 → 3\nThe output is 3 for every input.\nCutland, Ch. 2, Lemma 1.1; Exercise 3.4.1(a)"
+  },
+  {
+    "number": 12,
+    "text": "3.\nJOINING PROGRAMS \nTOGETHER"
+  },
+  {
+    "number": 13,
+    "text": "The Friction of Joining Programs\nOur instinct is to simply \nwrite the instructions of P \nfollowed immediately by Q \nto create a composite \nprogram P+Q \nThe Trap: What if program P relies on a jump instruction \nJ(m,n,q) \n              that points to a line of code that now belongs to Q? \n                   The program will crash or behave unpredictably. "
+  },
+  {
+    "number": 14,
+    "text": "Two hazards when joining programs\nCONTROL FLOW\nA former exit from P may land \ninside Q.\nQ's local addresses move.\nREGISTER CONTENTS\nQ inherits the final register \nconfiguration of P.\nThere is no automatic reset.\nFix the exits and addresses. Then protect the data.\nCutland, Ch. 2, §2, pp. 26-28"
+  },
+  {
+    "number": 15,
+    "text": "The Engineering Solution: Standard Form \nTo make programs modular, their exits must be predictable. For a program of length s, standard form \nrequires every jump target q ≤ s + 1. A run that halts exits at s + 1, possibly by fall-through. This does \nnot guarantee termination. Any program can be put in standard form without changing the function it \ncomputes.\n"
+  },
+  {
+    "number": 16,
+    "text": "Standard form gives a single exit \naddress\nP has length s. Every J(m,n,q) has q ≤ s + 1.\nInternal target: q ≤ s, so the jump stays in P.\nExit address: s + 1, including natural fall-through.\nStandard form controls how a run exits, if it exits.\nCutland, Ch. 2, Definition 2.1, p. 26"
+  },
+  {
+    "number": 17,
+    "text": "Every program has a standard-form \nversion\nIf q > s + 1, replace J(m,n,q) by J(m,n,s+1).\nEXAMPLE: s = 3\nJ(1,2,9) → J(1,2,4)\nWHY THIS WORKS\nBoth targets are outside P.\nThe register computation is \nunchanged.\nKeep all internal jumps and all register operands unchanged.\nCutland, Ch. 2, Lemma 2.2, p. 26"
+  },
+  {
+    "number": 18,
+    "text": "A standard program can still loop \nforever\n1 J(1,1,1)\nLength s = 1; target 1 ≤ 2. It is standard.\nThe comparison is always true: return to line 1 forever.\nFalse claim: standard form guarantees halting for every input.\nCutland, Ch. 2, Definition 2.1; new counterexample"
+  },
+  {
+    "number": 19,
+    "text": "Program Concatenation (PQ)\nShift jump addresses by the length s of P.\nWhen joining standard programs P (length s) and Q (length t), shift \nevery jump target in Q by s.\nJ(m, n, q) becomes J(m, n, s + q)."
+  },
+  {
+    "number": 20,
+    "text": "Concatenation: shift the jump targets in \nQ\nItem Local address Address in PQ\nP instruction or target q q: unchanged\nQ instruction or target q s + q\nQ exit t + 1 s + t + 1\nIn Q: J(m,n,q) becomes J(m,n,s+q).\nCutland, Ch. 2, Definition 2.3, p. 27"
+  },
+  {
+    "number": 21,
+    "text": "Worked join: the complete program\nP* · LENGTH 3\n1 Z(2)\n2 J(1,2,4)\n3 S(1)\nQ · LOCAL LINES\n1 J(1,2,3)\n2 S(2)\n3 T(2,1)\nP*Q · GLOBAL LINES\n1 Z(2)\n2 J(1,2,4)\n3 S(1)\n4 J(1,2,6)\n5 S(2)\n6 T(2,1)\nP* exits to Q at 4. The whole program exits to 7.\nCutland, Ch. 2, §2; new example"
+  },
+  {
+    "number": 22,
+    "text": "Trace the joined program on input 2\nExecuted Effect R₁ R₂ Next\nStart Input 2; other registers 0 2 0 1\n1: Z(2) Clear R₂ 2 0 2\n2: J(1,2,4) 2 ≠ 0, continue 2 0 3\n3: S(1) Increment R₁ 3 0 4\n4: J(1,2,6) 3 ≠ 0, continue 3 0 5\n5: S(2) Increment R₂ 3 1 6\n6: T(2,1) Copy R₂ to R₁ 1 1 7: halt\nTry input 0: which instructions are skipped?\nCutland, Ch. 2, Definition 2.3; new trace"
+  },
+  {
+    "number": 23,
+    "text": "Protecting the Memory Space: ρ(P)\nWhen running P as a subroutine for Q, P cannot be allowed to \noverwrite Q's saved data. We identify the highest register P \ntouches, ρ(P), and stage saved inputs and results beyond that \nboundary."
+  },
+  {
+    "number": 24,
+    "text": "Protected storage: the role of ρ(P)\nρ(P) is the largest register index mentioned in P.\nEXAMPLE\nZ(2); T(4,1); J(1,4,20)\nREGISTER OPERANDS\nIndices: 2, 4, 1, 1, 4\nρ(P) = 4; R₅ and beyond are \nsafe.\nThe target 20 names an instruction address, not a register.\nCutland, Ch. 2, §2, p. 27"
+  },
+  {
+    "number": 25,
+    "text": "The Black Box Abstraction \nWe can now \nabstract away the \nURM code. The \nnotation \nrepresents a \nblack box that \nautomatically \ntransfers inputs \nfrom specific \nregisters, \nexecutes program \nP cleanly, and \ndeposits the \nanswer into \ntarget register RI, \nwithout leaking \nunwanted data. "
+  },
+  {
+    "number": 26,
+    "text": "Calling a subroutine safely\nP[l₁,…,lₙ → l]: use stored inputs; save the output in Rl.\n1 Load source values into R₁,…,Rₙ.\n2 Clear the other working registers.\n3 Run P with corrected jump addresses.\n4 Copy R₁ to the destination Rl.\nSafe use here: saved inputs and results lie above the workspace.\nCutland, Ch. 2, §2 and Fig. 2a, p. 28"
+  },
+  {
+    "number": 27,
+    "text": "Checkpoint: control flow and memory\n1 P has length 5; its jump targets are 2, 6 and 13.\nWhich target must change for standard form?\n2 P has length 4. In Q, a jump is J(2,5,2).\nWhat does it become in PQ?\n3 Why is fixing jump addresses not enough?\nPause for answers before moving to substitution.\nCutland, Ch. 2, §2, pp. 26-28"
+  },
+  {
+    "number": 28,
+    "text": "4.\nSUBSTITUTION"
+  },
+  {
+    "number": 29,
+    "text": "The Substitution Theorem \nManufacturing new functions by nesting them. If the inner \nfunctions (gl...gk) and the outer function (f) are computable, then \ntheir substituted combination is also undeniably computable. "
+  },
+  {
+    "number": 30,
+    "text": "Substitution feeds outputs into a \nfunction\nh(x) ≃ f(g₁(x), …, gₖ(x))\nINPUT\nx = (x₁,…,xₙ)\nn input values\nINNER FUNCTIONS\ng₁,…,gₖ\nk output values\nOUTER FUNCTION\nf takes k inputs\nh takes n inputs\nIf f and every gᵢ are computable, then h is computable.\nCutland, Ch. 2, Theorem 3.1, p. 29"
+  },
+  {
+    "number": 31,
+    "text": "The domain condition belongs in the \ntheorem\n1 · INNER VALUES EXIST\ng₁(x), …, gₖ(x) must all be \ndefined.\n2 · THE OUTER VALUE EXISTS\n(g₁(x), …, gₖ(x)) must belong to \nDom(f).\nh(x) is defined exactly when both conditions hold.\nIf f and all gᵢ are total, h is total too.\nCutland, Ch. 2, note after Theorem 3.1, p. 29"
+  },
+  {
+    "number": 32,
+    "text": "A constant outer function cannot remove \ndivergence\nINNER FUNCTION\ng(x) never halts.\nProgram: J(1,1,1)\nOUTER FUNCTION\nf(u) = 0 for every u.\nProgram: Z(1)\nh(x) ≃ f(g(x)) is undefined for every x.\nCutland, Ch. 2, Theorem 3.1, domain note; new illustration"
+  },
+  {
+    "number": 33,
+    "text": "The Substitution Execution Flow \nThe composite program H \ncomputes substitution by \ncarefully managing \nsequential execution. It \nrelies heavily on our \nmemory protection trick \n( (P)) to ensure 𝜌\nintermediate values aren't \noverwritten before the \nmaster function ƒ is called. \n"
+  },
+  {
+    "number": 34,
+    "text": "The Substitution Memory Map \nA visual proof of safety. Choose m = max(n, k, ρ(F), ρ(G₁), …, ρ(Gₖ)). Registers \nabove this workspace provide dedicated storage for the original inputs and each \nintermediate result.\n"
+  },
+  {
+    "number": 35,
+    "text": "Proof plan: protect the required values\nm = max(n, k, ρ(F), ρ(G₁), …, ρ(Gₖ))\nWORKSPACE\nR₁,…,Rₘ\nReusable; may \nchange\nSAVED INPUTS\nRm+1,…,\nRm+n\nSAVED RESULTS\nRm+n+1,…,\nRm+n+k\nEvery Gᵢ receives the same saved input, not the previous run’s leftovers.\nCutland, Ch. 2, proof of Theorem 3.1, pp. 29-30"
+  },
+  {
+    "number": 36,
+    "text": "The constructed program H\nPROGRAM SCHEMA\nT(1,m+1); …; T(n,m+n)\nGᵢ[m+1,…,m+n → m+n+i] for i = 1,…,k\nF[m+n+1,…,m+n+k → 1]\nSave x → compute and save each gᵢ(x) → apply F to the saved values.\nCutland, Ch. 2, Theorem 3.1 and Fig. 2b, pp. 29-30"
+  },
+  {
+    "number": 37,
+    "text": "Why this proves computability\nIf h(x) is defined, every Gᵢ halts, then F halts.\nH returns f(g₁(x),…,gₖ(x)).\nIf H halts, all inner computations and the final\nouter computation have completed.\nProtected storage keeps every required value intact.\nH halts exactly on Dom(h), with the required output in R₁.\nCutland, Ch. 2, proof of Theorem 3.1, p. 31"
+  },
+  {
+    "number": 38,
+    "text": "Concrete substitution with six registers\ng₁(x,y) = x + 1 g₂(x,y) = y f(u,v) = v\nWorkspace Saved inputs Saved results\nR₁, R₂ R₃ = x, R₄ = y R₅ = g₁(x,y), R₆ = g₂(x,y)\nn = 2, k = 2, m = 2. The final result is returned to R₁.\nCutland, Ch. 2, Theorem 3.1; new worked illustration"
+  },
+  {
+    "number": 39,
+    "text": "Memory trace: h(4,9) = 9\nCompleted stage R₁ R₂ R₃ R₄ R₅ R₆\nInitial 4 9 0 0 0 0\nSave original input 4 9 4 9 0 0\nG₁[3,4 → 5] 5 9 4 9 5 0\nG₂[3,4 → 6] 9 9 4 9 5 9\nF[5,6 → 1] 9 9 4 9 5 9\nBefore G₂, reload (4,9). Keep the first result 5 safe in R₅.\nCutland, Ch. 2, Fig. 2b; new trace"
+  },
+  {
+    "number": 40,
+    "text": "Changing variables is substitution too\nOperation New function\nRearrangement h₁(x₁,x₂) ≃ f(x₂,x₁)\nIdentification h₂(x) ≃ f(x,x)\nDummy variable h₃(x₁,x₂,x₃) ≃ f(x₂,x₃)\nIf f is computable, all these functions are computable by projections.\nCutland, Ch. 2, Theorem 3.2, p. 31"
+  },
+  {
+    "number": 41,
+    "text": "Example 3.3: add three numbers\nKnown: A(u,v) = u + v is computable.\ng₁(x₁,x₂,x₃) = A(x₁,x₂); g₂(x₁,x₂,x₃) = x₃\nh(x₁,x₂,x₃) = A(g₁(x),g₂(x)) = x₁ + x₂ + x₃\nOn (2,4,7): inner results 6 and 7 → final result 13.\nCutland, Ch. 2, Example 3.3, pp. 31-32"
+  },
+  {
+    "number": 42,
+    "text": "Short proofs without new URM code\nConstant cₘ(x) = m:\nzero followed by m successor applications.\nFixed multiple m·x:\na finite sum of m copies of x; zero if m = 0.\nFixed parameter:\nh(x) ≃ f(U11(x),cₘ(x)) ≃ f(x,m).\nEach proof uses computable functions and finite substitution.\nCutland, Ch. 2, Exercises 3.4.1-2, p. 32"
+  },
+  {
+    "number": 43,
+    "text": "Totality in a decision procedure\nAssume g is total computable. Decide whether g(x) = y.\n1 Compute g(x), preserving y.\n2 Compare the result with y.\n3 Return 1 for equality; otherwise return 0.\nTotality is used in step 1: computing g(x) always finishes.\nCutland, Ch. 2, Exercise 3.4.3, p. 32"
+  },
+  {
+    "number": 44,
+    "text": "The ideas to leave with\nBasic functions give explicit computable building blocks.\nStandard form and jump offsets make control flow reusable.\nProtected registers and wrappers make data reusable.\nSubstitution preserves computability with its domain condition.\nComputability is preserved. Totality needs its own assumptions.\nCutland, Ch. 2, §§1-3, pp. 25-32"
+  },
+  {
+    "number": 45,
+    "text": "Practice: program-building checks\n1 Evaluate U34(2,5,8,11). Give its one-line program.\n2 Build c₂(x) = 2 from basic functions.\nThen give a URM program.\n3 P is Z(3); T(7,1); J(2,6,40).\nFind ρ(P). Does raw P touch R₈?\nTry first. Full solutions are in the speaker notes.\nBased on Cutland, Ch. 2, §§1-2; new questions"
+  },
+  {
+    "number": 46,
+    "text": "Practice: substitution and domains\n4 Four inner functions each take three inputs.\nHow many inputs do f and h take?\n5 If f(u,v) is computable, prove that\nh(x,y,z) ≃ f(z,z) is computable.\n6 If f is total, must f(g₁(x),g₂(x)) be defined\nfor every x? Explain.\nAlways check arity, saved data and the domain.\nBased on Cutland, Ch. 2, Theorems 3.1-3.2; new questions"
+  },
+  {
+    "number": 47,
+    "text": "Practice: memory layout and a short \nproof\n7 Let n = 3, k = 2 and m = 8 in the proof.\nLocate the saved inputs and results.\n8 For fixed m, prove h(x) ≃ f(x,m) computable\nwhen f is computable. What is Dom(h)?\n9 What can go wrong if an earlier result is stored\ninside a later subprogram’s workspace?\nA proof must account for the output and where it is defined.\nBased on Cutland, Ch. 2, Theorem 3.1 and Exercise 3.4.2"
+  },
+  {
+    "number": 48,
+    "text": "Reference map and lecture boundary\nTopic Cutland, Chapter 2\nBasic functions Lemma 1.1, p. 25\nStandard form and \njoining\nDefinitions 2.1, 2.3; Lemma 2.2, pp. 26-27\nRegisters and wrappers §2 and Fig. 2a, pp. 27-28\nSubstitution and proof Theorem 3.1 and Fig. 2b, pp. 29-31\nApplications and \nexercises\nTheorem 3.2; Example 3.3; Exercises 3.4, pp. \n31-32\nEnd of scope: the end of §3, before §4.\nPrimary reference: Cutland, Computability, Ch. 2, supplied extract"
+  },
+  {
+    "number": 49,
+    "text": "5.\nRECURSION"
+  },
+  {
+    "number": 50,
+    "text": "h(x, y + 1)  g(x, y, h(x, y))≃\nRecursion"
+  },
+  {
+    "number": 51,
+    "text": "h(x, y + 1)  g(x, y, ≃ h(x, y))\nRecursion"
+  },
+  {
+    "number": 52,
+    "text": "h(x, y + 1)  g(x, y, h(x, y))≃\nh(x,3)  g(x, 2, h(x,2))≃\nh(x,2)  g(x, 1, h(x,1))≃\nh(x,1)  g(x, 0, h(x,0))≃\nh(x,0)  f(x)≃\nRecursion"
+  },
+  {
+    "number": 53,
+    "text": "h(x, y + 1)  g(x, y, h(x, y))≃\nh(x,3)  g(x, 2, h(x,2))≃\nh(x,2)  g(x, 1, h(x,1))≃\nh(x,1)  g(x, 0, h(x,0))≃\nh(x,0)  f(x)≃\nRecursion"
+  },
+  {
+    "number": 54,
+    "text": "● Recursion is a method of defining a function by \nspecifying each of its values in terms of previously \ndefined values, and possibly using other already \ndefined functions.\nRecursion\n● Defining a new function h(x, y) using functions f(x) \nand g(x, y, z):\nh(x,0)  f(x)≃\nh(x, y + 1)  g(x, y, h(x, y))≃  "
+  },
+  {
+    "number": 55,
+    "text": "● Recursion is a method of defining a function by \nspecifying each of its values in terms of previously \ndefined values, and possibly using other already \ndefined functions.\nRecursion \n● Defining a new function h(x, y) using functions f(x) \nand g(x, y, z):\nh(x,0)  f(x)  ≃  → Base Case\nh(x, y + 1)  g(x, y, h(x, y))≃    → Recursive Step "
+  },
+  {
+    "number": 56,
+    "text": "Recursion Domain of a Recursively Defined Function\nh(x,0)  f(x)≃\nDomain rule: (x,0)  Dom(h)  x  Dom(f)∈ ⇔ ∈\nh(x, y+1)  g(x, y, h(x,y))≃\nDomain rule: (x, y+1)  Dom(h)  (x, y)  Dom(h) ∈ ⇔ ∈\n                                          And (x, y, h(x, y))  Dom(g)∈"
+  },
+  {
+    "number": 57,
+    "text": "Recursion Example of Definition by Recursion\n● Recursion Equations:\nBase Case: 0! = 1\nRecursive Step: (y + 1)! = y! * (y + 1)\n● Defining Functions:\nBase Constant α = 1\ng(y, z) = z * (y + 1)\nh(y) = y!"
+  },
+  {
+    "number": 58,
+    "text": "Recursion Primitive Recursion\n● The factorial function h(y) = y! is a primary \nexample of Primitive Recursion where the \nnumber of extra parameters n = 0.\n● Because y! is defined by primitive recursion \nusing computable base constant and \noperations (g), this guarantees that the \nfactorial function y! is computable."
+  },
+  {
+    "number": 59,
+    "text": "Recursion Primitive Recursion\n● Suppose that f(x) and g(x, y, z) are computable \nfunctions, where x = (x1, . . . , xn) then the \nfunction h(x,y) obtained from f and g by \nrecursion is computable."
+  },
+  {
+    "number": 60,
+    "text": "Recursion Building Computable Functions\n(x + y)\n● Base: x + 0 = x\n● Step: x + (y+1) = (x+y)+1\n● Core Idea: Relies on the \nsuccessor (adding 1) to \nthe previous sum.\n)xy(\n● Base: x * 0 = 0\n● Step: x * (y+1) = xy + x\n● Core Idea: Relies on \nrepeated addition (adding \nx to the previous product \nz)."
+  },
+  {
+    "number": 61,
+    "text": "Recursion Advanced Function Building Techniques\n Function Building \nTechniques\nConditional Logic & Decidable \nPredicates\nBounded Loops (Sums & Products)\nBounded Search (μ-Operator)"
+  },
+  {
+    "number": 62,
+    "text": "Recursion Advanced Function Building Techniques\n● All of these techniques are derived directly \nfrom primitive recursion, guaranteeing that \nany function built with them is computable."
+  },
+  {
+    "number": 63,
+    "text": "Recursion Conditional Logic & Decidable Predicates\n                  100    if Pr(X) and (not Even(x)) \ng(x) =     50      if  Even(X) and (x > 10)\n                          0        Otherwise"
+  },
+  {
+    "number": 64,
+    "text": "Recursion Conditional Logic & Decidable Predicates\n● Definition by Cases \n○ Analogous to if - else if - else statements in \nprogramming.\n○ If functions f1, ….,fk are computable and \nmutually exclusive predicates M1, … , Mk \nare decidable, then the function g(x) is \ncomputable."
+  },
+  {
+    "number": 65,
+    "text": "Recursion Conditional Logic & Decidable Predicates\n● Algebra of Decidability\nDecidable predicates are closed under \nstandard Boolean operations:\n● Negation: Not M(x)\n● Conjunction: M(x) and Q(x)\n● Disjunction: M(x) or Q(x)"
+  },
+  {
+    "number": 66,
+    "text": "Recursion Bounded Loops (Sums & Products)\n● Analogous to bounded for loops (Σ and ∏).\n● If f(x, z) is computable, its bounded iteration over z < \ny is computable.\n● We can construct x! using a bounded product of a \nsimple computable function (z + 1):\nFact(x) = ∏(z<x) (z + 1)"
+  },
+  {
+    "number": 67,
+    "text": "Recursion bounded μ-operator.\ng(x, y) = μz < y(f(x, z) = 0)\n● meaning the least z < y such that f(x, z) = 0.\n● Returns the upper bound y if no such z exists.\n● Guaranteed to be computable whenever f is total \ncomputable."
+  },
+  {
+    "number": 68,
+    "text": "Recursion Applications in Number Theory\nUsing cases, bounded loops, and the bounded μ-operator, \nwe can easily prove that fundamental number-theoretic \nfunctions are computable:\n○ D(x): The number of divisors of x (using bounded sum).\n○ Pr(x): Primality test 1 if x is prime, 0 otherwise.\n○ px: The xth prime number (using bounded μ-search to \nfind the next prime)."
+  },
+  {
+    "number": 69,
+    "text": "6.\nMINIMALISATION"
+  },
+  {
+    "number": 70,
+    "text": "Minimalisation VS Recursion & Substitution\nSubstitution & Recursion: \n● Act like a for loop\n● with a fixed boundary\n● they always move forward \nstep-by-step and always \nyield total functions\nMinimalisation (μ-operator):\n● Acts like a while loop\n● Unbounded Search \n● it searches upward \nwithout a pre-set limit \nuntil it finds a zero."
+  },
+  {
+    "number": 71,
+    "text": "Minimalisation How Minimalisation Works\ng(x) = y (f(x, y) = 0)μ\n● It defines a new function by finding the least \nvalue of y that makes a given function equal to \nzero: g(x) = the least  y  such that  f(x, y) = 0.\n● If the base function f(x, y) is computable, then \nthe resulting search function g(x) is also \ncomputable."
+  },
+  {
+    "number": 72,
+    "text": "Minimalisation The Search Algorithm\n"
+  },
+  {
+    "number": 73,
+    "text": "Minimalisation Computing the Square Root √x\n● Apply unbounded minimalisation to find the least \ny that zeros the function:\ng(x) = μy(|x-y^2|=0)\n● The μ-operator successfully transforms a total \nfunction into a non-total computable function.\n● Start with a simple total computable function: \nf(x, y) = |x-y^2|"
+  },
+  {
+    "number": 74,
+    "text": "Minimalisation Ackermann Function (x, y)𝝍\n● A total function that grows at a hyper-fast, \nexponential rate using double recursion.\n● It transcends the limits of primitive recursion, \nproving that the μ-operator is essential not just \nfor partial functions, but for building complex \ntotal functions.\n𝝍(x+1, y+1) ⋍ 𝝍(x, 𝝍(x+1, y))"
+  },
+  {
+    "number": 75,
+    "text": "THANK YOU!"
+  }
+]

@@ -1,0 +1,150 @@
+[
+  {
+    "number": 1,
+    "text": "CH A PTE R 3 · COMPUTABILITY\nChurch’s Thesis\nDifferent models of computation, one shared boundary — explained step by step\nPartial Recursive URM Turing Post Markov"
+  },
+  {
+    "number": 2,
+    "text": "ROA DM A P\nWhat this chapter covers\nPA RT 1\nThe big picture\nWhat computability means, and why \nall models are equal\nSlides 3–5\nPA RT 2\nRecursive functions\nBuilding functions from tiny pieces\nSlides 6–10\nPA RT 3\nTuring machines\nA tape, a head and a rulebook\nSlides 11–16\nPA RT 4\nPost & Markov\nComputing by rewriting text\nSlides 17–27\nPA RT 5\nBeyond numbers\nEncoding any object as a number\nSlide 28\nPA RT 6\nChurch’s Thesis\nThe claim, the evidence, how we use it\nSlides 29–36"
+  },
+  {
+    "number": 3,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 1 · THE BIG PICTURE\nIntroduction to Computability\nIN SIMPLE WORDS\nCan a problem be solved by \nfollowing clear, step-by-step \ninstructions? Computability \nstudies exactly that, so we first \nturn “instructions” into precise \nmath.\n1 Computability asks which problems admit an effective procedure.\n2 A formal model turns “mechanical method” into mathematics.\n3 This chapter compares models, and the thesis connecting them.\nThe recipe of this chapter procedure → model → theorem\n3"
+  },
+  {
+    "number": 4,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 1 · THE BIG PICTURE\nDifferent Approaches to Computability\nIN SIMPLE WORDS\nThink of three different languages \ndescribing the same idea: one \nspeaks in numbers, one in \nmachines, one in text rewriting.\n1 Number-theoretic: recursive and partial recursive functions.\n2 Machine-based: unlimited-register machines and Turing machines.\n3 Symbolic: Post systems and Markov normal algorithms.\nThree families of models same boundary · different syntax\n4"
+  },
+  {
+    "number": 5,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 1 · THE BIG PICTURE\nThe Fundamental Result\nIN SIMPLE WORDS\nAll these models are equally \npowerful. Like different \nprogramming languages: they look \ndifferent but can solve the same \nproblems.\n1 The major formal models compute exactly the same functions.\n2 Translations preserve inputs, outputs, and definedness.\n3 Model choice changes convenience, not computability.\nEqual in power PRF = URM = TM = Post = Markov\nPRF: partial recursive functions · URM: unlimited-register machine · TM: Turing machine\n5"
+  },
+  {
+    "number": 6,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 2 · RECURSIVE FUNCTIONS\nPartial Recursive Functions\nIN SIMPLE WORDS\nStart with three tiny built-in \nfunctions, then combine them with \nthree building tools. One tool is an \nopen-ended search, so a result \nmay never appear.\n1 Begin with zero, successor, and projection functions.\n2 Close under composition, primitive recursion, and minimization.\n3 Minimization may search forever, so functions may be partial.\nMinimization: the smallest y\nfor which g(x,y) = 0 μy [ g(x,y)=0 ]\n6"
+  },
+  {
+    "number": 7,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 2 · RECURSIVE FUNCTIONS\n(Total) Recursive vs. Partial Recursive Functions\n1 Recursive functions halt on every input in their domain type.\n2 Partial recursive functions may be undefined on some inputs.\n3 Nontermination represents undefinedness, not an error state.\nPartial recursive\nmay be undefined on some inputs\nRecursive (total)\ndefined on every input\ntotal ⊂ partial\nIN SIMPLE WORDS\n“Total” means the function always gives an answer. “Partial” means it sometimes runs forever, and that simply \nmeans “no answer”, not a crash.\n7"
+  },
+  {
+    "number": 8,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 2 · RECURSIVE FUNCTIONS\nPrimitive Recursive Functions\nIN SIMPLE WORDS\nA safer subset: only fixed loops, \nnever an open-ended search. Like \na program with only “for” loops \nand no “while”, it always finishes.\n1 Built without unbounded minimization.\n2 Every primitive recursive computation terminates.\n3 Includes addition, multiplication, powers, and bounded search.\nThe recursion scheme:\na base case and a step\nf(x,0) = g(x)\nf(x,y+1) = h(x,y,f(x,y))\n9"
+  },
+  {
+    "number": 9,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 2 · RECURSIVE FUNCTIONS\nLimits of Primitive Recursion\n1 Guaranteed termination restricts expressive growth patterns.\n2 The Ackermann function is total but not primitive recursive.\n3 Total computability extends beyond primitive recursion.\nRecursive (total)\nPrimitive recursive Ackermann\nPR ⊊ recursive\nIN SIMPLE WORDS\nAlways finishing is not enough to be primitive recursive. Ackermann’s function always finishes, yet it grows too \nfast for fixed loops to build it.\n10"
+  },
+  {
+    "number": 10,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 3 · TURING MACHINES\nTuring Computability\nIN SIMPLE WORDS\nPicture a tiny robot with an \nendless paper tape. Each step it \nreads a symbol, writes, moves, \nand changes its “mood” (state).\n1 A finite control interacts with an unbounded tape.\n2 Each step reads, writes, moves, and changes state.\n3 A tiny instruction set supports universal computation.\nIn state q reading a: go to q′,\nwrite b, move in direction D δ(q,a) = (q′,b,D)\n11"
+  },
+  {
+    "number": 11,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 3 · TURING MACHINES\nComponents of a Turing Machine\n1 Tape: infinite cells over a finite alphabet, blank almost everywhere.\n2 Head: scans one cell and moves left or right.\n3 Finite control: states, transition function, start and halt states.\n… 1 0 1 …\nHead on the “0” cell, control in state q₂\n(dashed cell = blank)\ntape + head + finite control\nIN SIMPLE WORDS\nThe tape is the memory, the head is the eye and pen, and the finite control is a small rulebook that decides what to \ndo next.\n12"
+  },
+  {
+    "number": 12,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 3 · TURING MACHINES\nTuring Machine Operations\n1 Read the symbol under the head.\n2 Write a symbol, then move L or R.\n3 Enter the next state specified by the transition function.\nREAD\nthe symbol \nunder the \nhead\nWRITE\na new \nsymbol\nMOVE\nleft or right\nSTATE\nswitch to \nnext state\n…then repeat until the machine halts\nIN SIMPLE WORDS\nEvery step is the same four-beat loop: look, write, move, switch state. Nothing else is ever needed.\n13"
+  },
+  {
+    "number": 13,
+    "text": "PART 3 · TURING MACHINES\nEncoding Numbers on the Tape\nIN SIMPLE WORDS\nWe always write one extra 1 so that 0 looks like a single “1” instead of looking like an empty blank tape.\n1 The Problem with Zero: An empty tape is full of blanks (B). If 0 had zero 1s, it would vanish.\n2 The Unary Rule: Represent every natural number x using x + 1 consecutive 1s.\n3 Multiple Inputs: Separate two inputs x and y with a single blank cell B.\nx = 0 → 1 ONE (0 + 1)\nx = 2 → 3 ONES (2 + 1)\nPAIR (2, 1) → 3 ONES · B · 2 ONES\nx ↦ 11…1 (x + 1 times)\n... B 1 B ...\n... B 1 1 1 B ...\n... 1 1 1 B 1 1 ..."
+  },
+  {
+    "number": 14,
+    "text": "P A R T  3 · TURING MACHINES\nTuring Machine Example 1: Alternate 1’s\n1 Task: M moves left to right, replacing alternate 1s with 0.\n2\nRules \nq₁ 1 0 q₂ q₂ 0 R q₂\nq₁ 0 R q₁ q₂ 1 R q₁\n3 Stop: M halts when it scans the first blank cell.\nI N P U T\n… …1 1 1 1 1 1 1 1 1 1\nO U T P U T\n… …0 1 0 1 0 1 0 1 0 1\nalternate 1s → 0\nI N  S I M P L E  W O R D S\nM walks along the tape, turns every other 1 into a 0, and stops as soon as it reaches a blank.\nChurch’s Thesis · Chapter 3 15"
+  },
+  {
+    "number": 15,
+    "text": "PART 3 · TURING MACHINES\nTuring Machine Example 2: Addition\nIN SIMPLE WORDS\nEach number uses an extra 1; M erases the first and last 1s, turns the middle blank into 1, and leaves x + y + 1 ones.\n1 Encoding: Represent each number n as n + 1 consecutive 1s so zero is never blank.\n2\n3 Stop: M halts in q₃ right after filling the middle gap, leaving x + y + 1 ones.\nINPUT (x = 2, y = 2 → 3 ones & 3 ones)\nOUTPUT (x + y = 4 → 5 ones)\n(x + 1) + (y + 1) − 1 = x + y + 1\nRules\n... 1 1 1 B 1 1 1 ...\n... B 1 1 1 1 1 1 ...\nq₁ 1 B q₂ (erase first 1, move R)\nq₂ 1 R q₂ (skip remaining 1s of x)\nq₂ B 1 q₃ (fill middle B with 1 & halt)"
+  },
+  {
+    "number": 16,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 3 · TURING MACHINES\nTuring-Computable Functions\nIN SIMPLE WORDS\nTo compute f(x): write x on the tape, \npress start and read y off the tape \nwhen it halts (giving f(x) = y). If it \nnever stops, f(x) is undefined. A \nfunction is Turing-computable if \nsuch a machine exists for all inputs.\n1 Encode input tuples as finite tape strings.\n2 Run the machine from its designated start configuration.\n3 If it halts with y encoded, the computed value is y.\n↓ means “halts”: M on input x\nhalts with f(x) on the tape M(⟨x⟩)↓ = ⟨f(x)⟩\n15"
+  },
+  {
+    "number": 17,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 3 · TURING MACHINES\nEquivalence of Three Formal Models\n1 Partial recursion describes functions algebraically.\n2 URMs expose register-level operational steps.\n3 Turing machines expose symbolic, local state transitions.\nPartial \nrecursion\nalgebra\nURM\nregisters\nTuring \nmachine\ntape\none class of computable functions\nthree views · one class\nIN SIMPLE WORDS\nSame mountain, three paths up: algebra, registers, or a tape. Each path reaches the same summit: exactly the \nsame set of functions.\n16"
+  },
+  {
+    "number": 18,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 4 · POST & MARKOV SYSTEMS\nPost and Markov: Symbol Manipulation\nIN SIMPLE WORDS\nForget numbers and machines. \nHere, computing means rewriting \ntext by following pattern rules, a \nbit like find-and-replace.\n1 Computation becomes rule-governed rewriting of strings.\n2 Rules operate on patterns rather than numeric registers.\n3 The models illuminate grammars, languages, and derivations.\nOne rewriting step word ⇒ word′\n17"
+  },
+  {
+    "number": 19,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 4 · POST & MARKOV SYSTEMS\nPost Systems: Basic Terminology\nIN SIMPLE WORDS\nThink of a word game: you have \nletters, a few starting words, and \nrules for making new words from \nwords you already have.\n1 Alphabet supplies symbols; words are finite symbol strings.\n2 Axioms are the initially available words.\n3 Productions license new words from previously obtained words.\nThe three ingredients alphabet · axioms · productions\n18"
+  },
+  {
+    "number": 20,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 4 · POST & MARKOV SYSTEMS\nPost Productions\nIN SIMPLE WORDS\nA production is an if-then rule on \ntext patterns: if you already have \nwords matching these patterns, \nyou may create this new word.\n1 A production is a schematic implication between word patterns.\n2 Variables stand for arbitrary strings over the alphabet.\n3 Matching plus substitution yields the next derivation step.\nIf g₁… gₘ are available,\nthen g can be produced g₁,…,gₘ ⟶ g\n19"
+  },
+  {
+    "number": 21,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 4 · POST & MARKOV SYSTEMS\nPost Canonical Systems\nIN SIMPLE WORDS\nA tidy version of Post systems: \nrules must follow a strict shape, \nwhich makes proofs simpler and \nloses no power.\n1 Canonical productions have a constrained antecedent/consequent form.\n2 Restrictions simplify encoding without reducing computational power.\n3 Derivations remain finite sequences from designated axioms.\nExample production shape\n(X stands for any string) uX ⟶ Xv\n20"
+  },
+  {
+    "number": 22,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 4 · POST & MARKOV SYSTEMS\nGenerating Palindromes\n1 Start with ε (the empty word) and each one- symbol word.\n2 If w is generated, then awa is generated for any symbol a.\n3 The construction grows symmetrically from the center.\nStart ε 0 1\nStep 1 00 11 010 101\nStep 2 0110 1001 …and so on\nw ↦ awa\nIN SIMPLE WORDS\nA palindrome reads the same backwards. The rule wraps any word you have with the same letter on both sides, \nso 0 becomes 101, and 11 becomes 0110.\n21"
+  },
+  {
+    "number": 23,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 4 · POST & MARKOV SYSTEMS\nPost-Generable Sets and Normal Form\nIN SIMPLE WORDS\nA set is “generable” if each \nmember can be produced by a \nfinite chain of rule steps. Normal \nform is a standard shape for rules, \nso proofs handle only one case.\n1 A set is generable when its members have finite derivations.\n2 Normal forms standardize productions for simulation proofs.\n3 Encoding details change; generated sets do not.\nFrom axioms A we can derive w\nin finitely many steps A ⊢* w\n22"
+  },
+  {
+    "number": 24,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 4 · POST & MARKOV SYSTEMS\nPost Systems and R.E. Sets\nIN SIMPLE WORDS\n“Recursively enumerable” means \nyou can list all members, though \nyou may never be able to say for \nsure that something is not a \nmember.\n1 Generated words can be enumerated by dovetailing derivations.\n2 Every recursively enumerable set has a Post presentation.\n3 Membership may be witnessed eventually without decidable rejection.\nr.e. = recursively enumerable Post-generable ⇔ r.e.\n23"
+  },
+  {
+    "number": 25,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 4 · POST & MARKOV SYSTEMS\nPost-Computable Functions\nIN SIMPLE WORDS\nA function becomes a set of pairs \n⟨input, output⟩. If the pair for x can \nbe derived, that is the answer. If \nnone ever is, f(x) is undefined.\n1 Represent input-output pairs as words in a generated relation.\n2 Uniqueness of output makes the relation function-like.\n3 Undefined inputs correspond to absent successful derivations.\nThe pair ⟨x,y⟩ is in the set\ngenerated for f ⟨x,y⟩ ∈ G_f\n24"
+  },
+  {
+    "number": 26,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 4 · POST & MARKOV SYSTEMS\nMonogenic Post Systems\nIN SIMPLE WORDS\nThe most minimal setup: one \nstarting word, and each step turns \nthe current word into the next, like \na single chain.\n1 A single axiom seeds the entire derivation structure.\n2 Productions repeatedly transform one generated word into another.\n3 Even severe syntactic economy retains rich behavior.\nA chain of words w₀ ⇒ w₁ ⇒ w₂ ⇒ ···\n25"
+  },
+  {
+    "number": 27,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 4 · POST & MARKOV SYSTEMS\nMarkov Normal Algorithms\n1 Use an ordered list of string-substitution rules.\n2 Apply the first rule whose left side occurs.\n3 A terminal rule stops; otherwise rewriting continues.\nRules, in priority order\n1. aa → a 2. a → b\nRun on the word “aab”\naab → rule 1 → ab → rule 2 → bb\nno rule fits anymore: stop\nα → β or α →· β\nIN SIMPLE WORDS\nA to-do list of find-and-replace rules in priority order. Always use the first rule that fits. The dotted arrow →· \nmeans “apply this rule and stop”.\n26"
+  },
+  {
+    "number": 28,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 4 · POST & MARKOV SYSTEMS\nMarkov and Post Computability\nIN SIMPLE WORDS\nDifferent style, same power: one \nrewrites by priority, the other \ngenerates by derivation, yet each \ncan simulate the other.\n1 Ordered substitution and derivational generation simulate one another.\n2 Both capture partial recursive functions under suitable encodings.\n3 Control strategy differs; extensional power agrees.\nSame computable functions Markov ≡ Post ≡ TM\n27"
+  },
+  {
+    "number": 29,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 5 · BEYOND NUMBERS\nComputability Beyond Natural Numbers\nIN SIMPLE WORDS\nThe models above work on \nnumbers. To compute on text, \ngraphs, formulas or programs, we \nfirst turn each object into a \nnumber (a code), a bit like ASCII.\n1 Encode strings, graphs, formulas, and programs as natural numbers.\n2 Require encodings and decodings to be effectively computable.\n3 Computability transfers across reasonable representations.\nEvery object has a code in ℕ object \n code ∈ ℕ\n28"
+  },
+  {
+    "number": 30,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 6 · CHURCH’ S  TH E S IS\nChurch’s Thesis\nIN SIMPLE WORDS\nThe claim: if a person could \ncalculate something by a clear \nmechanical method, then a formal \nmodel such as a Turing machine \ncan compute it too.\n1 Every effectively calculable function is computable in a formal model.\n2 The claim connects an informal idea to precise mathematics.\n3 It is a thesis, not a theorem, because “effective” is preformal.\nThe thesis in one line effective calculability = formal computability\n29"
+  },
+  {
+    "number": 31,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 6 · CHURCH’ S  TH E S IS\nEvidence for Church’s Thesis\nIN SIMPLE WORDS\nWe can’t prove it, but the \nevidence is strong: every serious \nattempt to define “computable” \nhas landed on the same class of \nfunctions.\n1 Convergence: independent models agree on the same class of functions.\n2 Invariance: robust even when the machine architecture changes a lot.\n3 Experience: all known effective procedures can be formalized faithfully.\nThree kinds of evidence convergence · invariance · experience\n30"
+  },
+  {
+    "number": 32,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 6 · CHURCH’ S  TH E S IS\nApplying Church’s Thesis\nIN SIMPLE WORDS\nUse it as a shortcut: describe the \nalgorithm clearly in words, check \neach step is mechanical, and \nconclude a formal machine exists, \nwithout building it.\n1 Describe an unambiguous finite procedure at an appropriate level.\n2 Argue each operation is mechanically realizable.\n3 Invoke the thesis to conclude formal computability.\nThe shortcut algorithmic description ⇒ computable\n31"
+  },
+  {
+    "number": 33,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 6 · CHURCH’ S  TH E S IS\nExample: Bounded URM Simulation\nIN SIMPLE WORDS\nRun a program for at most t steps. \nBecause we always stop after t \nsteps, the simulator always \nfinishes, so it is computable.\n1 Simulate a URM program for at most t steps.\n2 Maintain encoded registers and the current instruction counter.\n3 Bounded iteration guarantees termination for every (P,x,t).\nProgram P, input x,\nstep limit t Sim(P,x,t)\n32"
+  },
+  {
+    "number": 34,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 6 · CHURCH’ S  TH E S IS\nExample: Parallel Computation\n1 Interleave one step from each of several computations.\n2 Dovetailing prevents any active branch from being ignored forever.\n3 Accept as soon as one branch produces the required witness.\nOne machine, taking turns\nM₁ M₂ M₃ M₁ M₂ M₃ M₁ M₂ M₃\none step each, round after round: nobody is starved\nM₁ ∥ M₂ ∥ M₃\nIN SIMPLE WORDS\nLike a teacher helping three students in turn: even if one student is stuck forever, the others still get help, and we \nstop as soon as one finds the answer.\n33"
+  },
+  {
+    "number": 35,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 6 · CHURCH’ S  TH E S IS\nExample: Decimal Digits of π\nIN SIMPLE WORDS\nπ never ends, but any single digit \nis reachable: compute π more and \nmore precisely until you are sure \nof digit number n.\n1 Use an effective numerical method with certified error bounds.\n2 Increase precision until the requested digit is determined.\n3 Each fixed position is computable despite π being infinite.\nThe n-th decimal digit of π digit_π(n)\n34"
+  },
+  {
+    "number": 36,
+    "text": "Church’s Thesis · Chapter 3\nPA RT 6 · CHURCH’ S  TH E S IS\nChurch’s Thesis in Proofs\nIN SIMPLE WORDS\nIn proofs we describe the \nalgorithm at a high level instead of \ndrawing the machine. And \nremember: showing it can be done \nis not showing it is fast.\n1 Use high-level algorithms instead of low-level machine encodings.\n2 State representations and effective subroutines explicitly.\n3 Separate computability from complexity: existence is not efficiency.\nThe proof recipe clear procedure + thesis = proof\n35"
+  },
+  {
+    "number": 37,
+    "text": "Church’s Thesis · Chapter 3\nK E Y TA K E A WA YS\nChapter 3 in three ideas\n1\nMany radically different \nmodels define the same \ncomputable functions.\n2\nPartiality captures \nnontermination; encoding\nextends the domain.\n3\nChurch’s Thesis legitimizes \nprecise algorithmic \nreasoning.\none idea · many models\n36"
+  }
+]

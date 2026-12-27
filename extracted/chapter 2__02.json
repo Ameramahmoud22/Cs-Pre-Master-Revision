@@ -1,0 +1,58 @@
+[
+  {
+    "number": 1,
+    "text": "Computability theory  \n(CS 6111)\nComputer Science Premaster\nBy\nAssistant. Prof. Dr. Taher T. Hamza\nFaculty of Computer and Info, \nMansoura University\nAssistant. ProfDr.Mohamed A. El-dosuky\nFaculty of Computer and Info, \nMansoura University\n"
+  },
+  {
+    "number": 2,
+    "text": ""
+  },
+  {
+    "number": 3,
+    "text": "Basic functions\nThe following basic functions are computable:\na) the zerofunction 0(  0(x) =0for all x ) \nb) the successorfunction x + 1\nc) for each n ≥1 and 1≤ i ≤n. the projectionfunction  \ngiven by (x1, x2, …, xn) = xi.\nProvethat they are computable : \nn\niU\na) 0: program Z(l)\nb) x+1:program S(1)\nc)       : program T(i, 1).n iU"
+  },
+  {
+    "number": 4,
+    "text": "program standard form\nA program P = I1, I2,…, ISisin standard form if for \nevery jump instruction J(m, n, q) in P we have q ≤ s+1\nconcatenation of programs\nLet P and Q be programs of lengths s, t respectively, in \nstandard form. The join or concatenation of P and Q \nwritten PQ is the program I1, I2,…,IS, IS+1,…, IS+twhere \nP = I1, I2,…, ISand \nQ = Is+1,…, IS+t\nwith each jump J(m, n, q) replaced by J(m, n, s + q)."
+  },
+  {
+    "number": 5,
+    "text": "1) Substitution\nSubstitution: is a common way of manufacturing new \nfunctions from old is to substitute functions into other \nfunctions.\nSuppose that f(y1,…, yk) and g1(x), …, gk(x) are computable \nfunctions, where x=(x1, …, xn).\nThen the function h(x) given by  \nis computable\n )(),....,()( 1 xgxgfxh k"
+  },
+  {
+    "number": 6,
+    "text": "Substitution theorem proof\n"
+  },
+  {
+    "number": 7,
+    "text": "Substitution theorem proof\n"
+  },
+  {
+    "number": 8,
+    "text": "2) Recursion \nRecursion is a method of defining a function by specifying \neach of its values in terms of previously defined values, and \npossibly using other already defined functions.\nwe can find the function h(x, y) by recursion as:\nh(x, 0) ≈ f(x)\nh(x, y + 1) ≈ g(x, y, h(x, y))\nThis recursion called primitive recursion."
+  },
+  {
+    "number": 9,
+    "text": "Recursion theorem proof\n"
+  },
+  {
+    "number": 10,
+    "text": "Theorem 4.5 :\nthe following functions are computable\nx ×y, \nxy\ncut-off subtraction, \nmin(x, y), \nmax(x, y), \nrm(x, y)= remainder when y is divided by x,\nqt(x, y)= quotient when y is divided by x\nProof:  page 36 and 37\nxy"
+  },
+  {
+    "number": 11,
+    "text": "Algebra of decidability \nSuppose that M(x) and Q(x) are decidable predicates; then \nthe following are also decidable.\n'not M(x) '\n'M(x) and Q(x)'\n'M(x) or Q(x)‘\nProof: Characteristic functions of these predicates are:\n'not M(x) ' : \n'M(x) and Q(x)' : CM(x)CQ(x)\n'M(x) or Q(x)' : max(CM(x), CQ(x))\nEach of these functions on the right is computable provided \nCM, CQare, by substitution in functions from Theorem 4.5\n)(1 xCM"
+  },
+  {
+    "number": 12,
+    "text": "3) Minimalisation\nMinimalisation. \nOne of the simple function-building operations of recursive \nfunction theory. If we are given a computable function \nf(x,y), then we posit another function g which computes the \nleast value of y (a natural number) such that f(x,y) = 0. \nWe say that g is created from f by minimization. One way \nthat g might work is to start from 0 and test every natural \nnumber in order, stopping at the first value which makes \nf(x,y) = 0. \ng(x) = the least y (μ) such that  f(x,y) = 0."
+  },
+  {
+    "number": 13,
+    "text": "MinimalisationTheorem proof\n"
+  },
+  {
+    "number": 14,
+    "text": "Quiz : Convert the following C++ code \nsegments into equivalent URM code \na)  for( r = 0; r < n; r++) { for_body}\nb) if( x==y ){if_body} else {else_body}\nc) inti ; do{ do_body} while(i != n);\n"
+  }
+]

@@ -1,0 +1,314 @@
+[
+  {
+    "path": "chapter 1/01.pdf",
+    "extension": ".pdf",
+    "status": "processed",
+    "pages_or_slides": 14,
+    "text_chars": 3368,
+    "error": null
+  },
+  {
+    "path": "chapter 1/1.pptx",
+    "extension": ".pptx",
+    "status": "processed",
+    "pages_or_slides": 14,
+    "text_chars": 3184,
+    "error": null
+  },
+  {
+    "path": "chapter 2/02.pdf",
+    "extension": ".pdf",
+    "status": "processed",
+    "pages_or_slides": 14,
+    "text_chars": 3101,
+    "error": null
+  },
+  {
+    "path": "chapter 2/2.pptx",
+    "extension": ".pptx",
+    "status": "processed",
+    "pages_or_slides": 14,
+    "text_chars": 2882,
+    "error": null
+  },
+  {
+    "path": "chapter 2/ch02-computability.pdf",
+    "extension": ".pdf",
+    "status": "processed",
+    "pages_or_slides": 75,
+    "text_chars": 17925,
+    "error": null
+  },
+  {
+    "path": "chapter 3/03.pdf",
+    "extension": ".pdf",
+    "status": "processed",
+    "pages_or_slides": 11,
+    "text_chars": 3269,
+    "error": null
+  },
+  {
+    "path": "chapter 3/3.pptx",
+    "extension": ".pptx",
+    "status": "processed",
+    "pages_or_slides": 11,
+    "text_chars": 3122,
+    "error": null
+  },
+  {
+    "path": "chapter 3/Chapter 3 - Church’s Thesis.pdf",
+    "extension": ".pdf",
+    "status": "processed",
+    "pages_or_slides": 37,
+    "text_chars": 18058,
+    "error": null
+  },
+  {
+    "path": "chapter 3/comparsion total partial.jpeg",
+    "extension": ".jpeg",
+    "status": "processed",
+    "pages_or_slides": 0,
+    "text_chars": 0,
+    "error": null
+  },
+  {
+    "path": "chapter 3/Evidence for Church’s Thesis.jpeg",
+    "extension": ".jpeg",
+    "status": "processed",
+    "pages_or_slides": 0,
+    "text_chars": 0,
+    "error": null
+  },
+  {
+    "path": "chapter 3/Initial Functions.jpeg",
+    "extension": ".jpeg",
+    "status": "processed",
+    "pages_or_slides": 0,
+    "text_chars": 0,
+    "error": null
+  },
+  {
+    "path": "chapter 3/lecture moral.jpeg",
+    "extension": ".jpeg",
+    "status": "processed",
+    "pages_or_slides": 0,
+    "text_chars": 0,
+    "error": null
+  },
+  {
+    "path": "chapter 3/Limits of Primitive Recursion.jpeg",
+    "extension": ".jpeg",
+    "status": "processed",
+    "pages_or_slides": 0,
+    "text_chars": 0,
+    "error": null
+  },
+  {
+    "path": "chapter 3/palindorme post example.jpeg",
+    "extension": ".jpeg",
+    "status": "processed",
+    "pages_or_slides": 0,
+    "text_chars": 0,
+    "error": null
+  },
+  {
+    "path": "chapter 3/Post-Computable Functions.jpeg",
+    "extension": ".jpeg",
+    "status": "processed",
+    "pages_or_slides": 0,
+    "text_chars": 0,
+    "error": null
+  },
+  {
+    "path": "chapter 3/Total VS partial Functions.jpeg",
+    "extension": ".jpeg",
+    "status": "processed",
+    "pages_or_slides": 0,
+    "text_chars": 0,
+    "error": null
+  },
+  {
+    "path": "chapter 3/Turing Machine example.jpeg",
+    "extension": ".jpeg",
+    "status": "processed",
+    "pages_or_slides": 0,
+    "text_chars": 0,
+    "error": null
+  },
+  {
+    "path": "chapter 3/Turing Machine Operations.jpeg",
+    "extension": ".jpeg",
+    "status": "processed",
+    "pages_or_slides": 0,
+    "text_chars": 0,
+    "error": null
+  },
+  {
+    "path": "chapter 3/Turing Machine.jpeg",
+    "extension": ".jpeg",
+    "status": "processed",
+    "pages_or_slides": 0,
+    "text_chars": 0,
+    "error": null
+  },
+  {
+    "path": "chapter 4/04.pdf",
+    "extension": ".pdf",
+    "status": "processed",
+    "pages_or_slides": 15,
+    "text_chars": 2715,
+    "error": null
+  },
+  {
+    "path": "chapter 4/4.pptx",
+    "extension": ".pptx",
+    "status": "processed",
+    "pages_or_slides": 15,
+    "text_chars": 2558,
+    "error": null
+  },
+  {
+    "path": "chapter 4/Chapter4 - Numbering Computable Functions.pdf",
+    "extension": ".pdf",
+    "status": "processed",
+    "pages_or_slides": 30,
+    "text_chars": 13397,
+    "error": null
+  },
+  {
+    "path": "chapter 5/05.pdf",
+    "extension": ".pdf",
+    "status": "processed",
+    "pages_or_slides": 11,
+    "text_chars": 3988,
+    "error": null
+  },
+  {
+    "path": "chapter 5/5.pptx",
+    "extension": ".pptx",
+    "status": "processed",
+    "pages_or_slides": 11,
+    "text_chars": 3927,
+    "error": null
+  },
+  {
+    "path": "chapter 6/06.pdf",
+    "extension": ".pdf",
+    "status": "processed",
+    "pages_or_slides": 14,
+    "text_chars": 3635,
+    "error": null
+  },
+  {
+    "path": "chapter 6/6.pptx",
+    "extension": ".pptx",
+    "status": "processed",
+    "pages_or_slides": 14,
+    "text_chars": 3548,
+    "error": null
+  },
+  {
+    "path": "chapter 7/07.pdf",
+    "extension": ".pdf",
+    "status": "processed",
+    "pages_or_slides": 13,
+    "text_chars": 3050,
+    "error": null
+  },
+  {
+    "path": "chapter 7/7.pptx",
+    "extension": ".pptx",
+    "status": "processed",
+    "pages_or_slides": 13,
+    "text_chars": 2888,
+    "error": null
+  },
+  {
+    "path": "chapter 8/08.pdf",
+    "extension": ".pdf",
+    "status": "processed",
+    "pages_or_slides": 15,
+    "text_chars": 1412,
+    "error": null
+  },
+  {
+    "path": "chapter 8/8.pptx",
+    "extension": ".pptx",
+    "status": "processed",
+    "pages_or_slides": 15,
+    "text_chars": 1279,
+    "error": null
+  },
+  {
+    "path": "chapter 9/09.pdf",
+    "extension": ".pdf",
+    "status": "processed",
+    "pages_or_slides": 16,
+    "text_chars": 2025,
+    "error": null
+  },
+  {
+    "path": "chapter 9/9.pptx",
+    "extension": ".pptx",
+    "status": "processed",
+    "pages_or_slides": 16,
+    "text_chars": 1862,
+    "error": null
+  },
+  {
+    "path": "lectures/ch 10.pptx",
+    "extension": ".pptx",
+    "status": "processed",
+    "pages_or_slides": 19,
+    "text_chars": 906,
+    "error": null
+  },
+  {
+    "path": "lectures/ch 12.pptx",
+    "extension": ".pptx",
+    "status": "processed",
+    "pages_or_slides": 33,
+    "text_chars": 4715,
+    "error": null
+  },
+  {
+    "path": "question bank/2014.pdf",
+    "extension": ".pdf",
+    "status": "processed",
+    "pages_or_slides": 11,
+    "text_chars": 14967,
+    "error": null
+  },
+  {
+    "path": "question bank/2015.pdf",
+    "extension": ".pdf",
+    "status": "processed",
+    "pages_or_slides": 11,
+    "text_chars": 13766,
+    "error": null
+  },
+  {
+    "path": "question bank/Computability 2023 (2).pdf",
+    "extension": ".pdf",
+    "status": "processed",
+    "pages_or_slides": 3,
+    "text_chars": 5298,
+    "error": null
+  },
+  {
+    "path": "question bank/Computability-2024 (2).pdf",
+    "extension": ".pdf",
+    "status": "needs_ocr",
+    "pages_or_slides": 3,
+    "text_chars": 0,
+    "error": null
+  },
+  {
+    "path": "question bank/question bank (2).docx",
+    "extension": ".docx",
+    "status": "processed",
+    "pages_or_slides": 375,
+    "text_chars": 25911,
+    "error": null
+  }
+]

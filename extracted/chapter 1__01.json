@@ -1,0 +1,58 @@
+[
+  {
+    "number": 1,
+    "text": "Computability theory  \n(CS 6111)\nComputer Science Premaster\nBy\nAssistant. Prof. Dr. Taher T. Hamza\nFaculty of Computer and Info, \nMansoura University\nAssistant. ProfDr.Mohamed A. El-dosuky\nFaculty of Computer and Info, \nMansoura University\n"
+  },
+  {
+    "number": 2,
+    "text": ""
+  },
+  {
+    "number": 3,
+    "text": "Computability theory\nComputability theory:is that part of the \ntheory of computation dealing with which \nproblemsare solvableby algorithms.\nTextbook : https://bit.ly/3nWCTqr"
+  },
+  {
+    "number": 4,
+    "text": "Algorithm\nAlgorithm (effective procedure):is mechanical rules, or \nmethod, or program for performing some math operations.\nAlgorithm is the procedure carried out by the black box to obtain the \noutput from the input.\nEX: f(x,y) = x + y\nAlgorithm is the procedure that add the two number x, y. \nInput Output\nBlack Box"
+  },
+  {
+    "number": 5,
+    "text": "Unlimited Register Machine\nUnlimited Register machine (URM):\nIs a mathematical idealization of a computer.\nIt has an infinite number of registers labeled R1, R2,…. Which contains a \nnatural number r1, r2,…\nIt has four instructions:\nZero instruction: Z(n), to change the contents of Rnto 0.\nSuccessor instruction: S(n) , to increase the contents of Rnby 1. \nTransfer instruction: T(m, n) , to replace the contents of Rnby the \nnumber rmcontained in Rm.\nJump instruction: J(m, n, q) , the contents of Rn, Rmare compared and \nthen:\nIf rm= rn, then URM proceeds to qthinstruction in the program.\nIf m = n (r1= r1) this called unconditional jump.\nIf rm≠ rn, then URM proceeds to next instruction in the program.\n"
+  },
+  {
+    "number": 6,
+    "text": "Unlimited Register Machine  -Example\nConsider the following program P:\nI1: J(1, 2, 6)\nI2:S(2)\nI3:S(3)\nI4:J(1, 2, 6)\nI5:J(1, 1, 2)\nI6:T(3, 1)\nInitial configuration is\nR1            R2            R3            R4          R5  ….\n8 4 2 0 0 .."
+  },
+  {
+    "number": 7,
+    "text": "Example\nI1: J(1, 2, 6)\nI2: S(2)\nI3: S(3)\nI4: J(1, 2, 6)\nI5: J(1, 1, 2)\nI6: T(3, 1)"
+  },
+  {
+    "number": 8,
+    "text": "Example\nI1: J(1, 2, 6)\nI2: S(2)\nI3: S(3)\nI4: J(1, 2, 6)\nI5: J(1, 1, 2)\nI6: T(3, 1)\n"
+  },
+  {
+    "number": 9,
+    "text": "Example\nI1: J(1, 2, 6)\nI2: S(2)\nI3: S(3)\nI4: J(1, 2, 6)\nI5: J(1, 1, 2)\nI6: T(3, 1)\n"
+  },
+  {
+    "number": 10,
+    "text": "URM-Computable functions \nLet fbe a partial function from Nnto N.\na) Suppose that P is a program and let a1, a2, … , an, b N.\ni) The computation P(a1, a2, … , an) converges to b if \nP(a1, a2, … , an)and in the final configuration b is in R1. We write this P(a1, a2, … , an)b .\nii) P URM-computes  fif , for every a1, a2, … , an, b  \nP(a1, a2, … , an)b if and only if (a1, a2, … , an) Dom(f) and f(a1, a2, … , an) = b. \nb) The function fis URM-computable if there is a program \nthat URM-computes f.\nThe class of URM-computable functions is denoted by C \nand n-aryURM functions by C n."
+  },
+  {
+    "number": 11,
+    "text": "Show that the following function is URM-computable \n\n\n\n\n  0  x if0 0  x if1)(xf\nZ(2)\nJ(1, 2, 4)\nJ(1, 1, 5)\nS(2)\nT(2, 1)\n"
+  },
+  {
+    "number": 12,
+    "text": "Show that the following functions are URM-computable \nx+ y\n\n  \n odd is x If\neven is x If            2 1 )(\nundefined\nxxf\nAnswer : Page 17 and 18\nAnswer : Page 20 and 21"
+  },
+  {
+    "number": 13,
+    "text": "Decidable predicates\nPredicate means relation or property (as x < y).\nThe predicate M(x) is decidable if there is a characteristic function \nCM(x) is computable.\nExample:\nSuppose that M(x1, x2, …,. xn) is n-arypredicate;\nThe characteristic function is \n1     if M(x) holds,\nCM(x) =  \n0    if M(x) doesn’t hold."
+  },
+  {
+    "number": 14,
+    "text": "Show that the (x = 0) predicate is decidable\nThe characteristic function ca(x) is given by:\nwe have shown that this function is computable\nSo the predicate \"x = 0\" is decidable.\n\n\n\n\n  0  x if0 0  x if1)(xca"
+  }
+]

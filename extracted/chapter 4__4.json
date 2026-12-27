@@ -1,0 +1,62 @@
+[
+  {
+    "number": 1,
+    "text": "Computability theory\n(CS 6111)\nComputer Science Premaster\nBy"
+  },
+  {
+    "number": 2,
+    "text": "4\nNumbering computable functions"
+  },
+  {
+    "number": 3,
+    "text": "Numbering programs\nA set X is denumerable if there is a bijective  f:Xℕ.\nX = domain\nℕ = Range\nBijective =  f  is bijective if for every y in Y there \n                       is exactly one x in X such that f(x) = y. \n\nA set X is enumerable if there is a surjective g:ℕX."
+  },
+  {
+    "number": 4,
+    "text": "I is effectively denumerable. \u000bWhere I  is the set of URM instructions"
+  },
+  {
+    "number": 5,
+    "text": "I is effectively denumerable. \u000bWhere I  is the set of URM instructions\nπ(m,n) = 2m(2n+1) - 1\nπ1(x)= (x+1)\nπ2(x)= ½((x+1)/2 π 1(x) -1)\nπ(m,n,q) = π(π(m-1,n-1),q - 1)\nζ -1(x) = (π1(π1(x)) + 1, π2(π1(x)) + 1,π2(x) + 1)"
+  },
+  {
+    "number": 6,
+    "text": "the set P of all URM-programs is effectively denumerable"
+  },
+  {
+    "number": 7,
+    "text": "the set P of all URM-programs is effectively denumerable\nτ(a1,..,ak)= 2a1 + 2a1+a2+1 + 2a1+a2+a3+2 +..+ 2a1+a2+…+ak + k-1 – 1"
+  },
+  {
+    "number": 8,
+    "text": "Example-1\nLet P is a program with instructions \n\tT(1,3), \n\tS(4), \n\tZ(6). \n          Find γ(P) ??\nSolution:\nβ(T(1,3)) = 4π(0,2)+2 = 4(20(2x2+1)-1)+2 = 18\nβ(S(4))    = 4x3+1  = 13\nβ(Z(6))    = 4x5+0  = 20\n\nγ(P)    = 218 + 232 + 253 – 1\n                 = 9007203549970431"
+  },
+  {
+    "number": 9,
+    "text": "Example-2\nFind P4127\nSolution:\n4127 = 25 + 212  – 1\nso P4127 is a program with two instructions I1,I2\n( I1)= 5 = 4×1+ 1\n( I2)=12 – 5 – 1=6 =4×1+2 = 4(1,0)+2\n\nI1 = S(2) and I2 = T(2,1)\n\nSo P4127  is\nS(2) \nT(2,1)\n4128 = 1000000100000 binary"
+  },
+  {
+    "number": 10,
+    "text": "Take home exercise\nFind \n(a)   β( J(3, 4, 2) )\n(b)   β-1( 503 )\n(c)   The code of the following program :\n\t\tT(3, 4),  S(3),  Z(1)\n(d)   P100"
+  },
+  {
+    "number": 11,
+    "text": "Numbering computable functions\nDefinition:\n\nFor each a     ℕ, and n ≥ 1:\n\n\n\n\n\n\n\n\nThe symbol a is used to represent the code or index of a function.\nÎ"
+  },
+  {
+    "number": 12,
+    "text": "Diagonal method\nDiagonal method is a method used to construct a total function f  where f isn’t computable.\n\n\n\n\n\n\n\n\n\n\n\n\n The previous theorem is an example of diagonal method. \n The function f is constructed by taking the diagonal entries on the table (circled).\n Thus f(n) is differs from øn(n) for each n.\n Where the function øn(m) is not defined."
+  },
+  {
+    "number": 13,
+    "text": "there is a total unary function that is not computable"
+  },
+  {
+    "number": 14,
+    "text": "s-m-n theorem (Parameterization Theorem)\nFor each m, n  ≥ 1 there is a total computable (m + 1)-ary function \nSmn (e, x) such that\n\n\n\nProof:\nFor any i ≥ 1 let Q(i,x) be the subroutine that replace the current contents of Ri by x\n\nZ(i)\nS(i)\n.\n.\nS(i)\nx times"
+  },
+  {
+    "number": 15,
+    "text": "s-m-n theorem (proof cont.)\nThen for fixed m,n define Smn (e, x) to be the code number of the following program: \n\n\n\n\n\n\n\n\n\n\n\nFrom this explicit definition, and effectiveness of γ and γ-1, we get Smn is effectively computable.\nHence, by Church’s thesis Smn  is computable."
+  }
+]

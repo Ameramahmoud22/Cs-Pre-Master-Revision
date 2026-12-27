@@ -1,0 +1,62 @@
+[
+  {
+    "number": 1,
+    "text": "Computability theory  (CS 6111)\nComputer Science Premaster\nBy\nAssistant. Prof. Dr. Taher T. Hamza\nFaculty of Computer and Info, \nMansoura University\nAssistant. ProfDr.Mohamed A. El-dosuky\nFaculty of Computer and Info, \nMansoura University\nMansoura University\nFaculty of Computer and Information\nDepartment of Computer Science\nFirst Semester 2020-2021"
+  },
+  {
+    "number": 2,
+    "text": ""
+  },
+  {
+    "number": 3,
+    "text": "Formal arithmetic\nThe language L has its own alphabet, which includes \nthe symbols 0, 1, +,×, = \nand also symbols for logical notions as follows: \n¬('not'), \n^('and'), \nv ('or'), \n('implies'), \n∀('for all'), \n∃('there exists')."
+  },
+  {
+    "number": 4,
+    "text": "Example \nthe falseinformal statement '5 is even' would be \nexpressed formally in L by the statement\n"
+  },
+  {
+    "number": 5,
+    "text": "set of all possible meaningful statements\n"
+  },
+  {
+    "number": 6,
+    "text": "Two conditions \n"
+  },
+  {
+    "number": 7,
+    "text": "simplified Gödel incompleteness theorem\nA formal system (A, D)(for the language L) consists of\na set A (the axioms) and \nan explicit definition D of the notion of a formal proof \nof a statement\nRosser shows that there is no formal system of \narithmetic satisfying conditions that A is recursive\nand consistencyand completeness \nIn other words, any consistent formal system of \narithmetic having a recursive set of axioms is \nincomplete."
+  },
+  {
+    "number": 8,
+    "text": "simplified Gödel incompleteness theorem\n"
+  },
+  {
+    "number": 9,
+    "text": "simplified Gödel incompleteness theorem\n"
+  },
+  {
+    "number": 10,
+    "text": "simplified Gödel incompleteness theorem\n"
+  },
+  {
+    "number": 11,
+    "text": "Peanoarithmetic \n"
+  },
+  {
+    "number": 12,
+    "text": "ω-consistancy\n"
+  },
+  {
+    "number": 13,
+    "text": "Gödel incompleteness theorem\n"
+  },
+  {
+    "number": 14,
+    "text": "Gödel incompleteness (a).\n"
+  },
+  {
+    "number": 15,
+    "text": "Gödel incompleteness (b).\n"
+  }
+]

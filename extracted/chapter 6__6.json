@@ -1,0 +1,58 @@
+[
+  {
+    "number": 1,
+    "text": "Computability theory\n(CS 6111)\nComputer Science Premaster\nBy\nMansoura University\nFaculty of Computer and Information\nDepartment of Computer Science\nFirst Semester 2020-2021"
+  },
+  {
+    "number": 2,
+    "text": "6\nDecidability, undecidability"
+  },
+  {
+    "number": 3,
+    "text": "Introduction\nDecidability: means that we have a decision before execution.\n\nA predicate M(x) is said to be decidable if its characteristic function CM is computable.\n\t                    1 \tif  M(x) holds, \n\t\t                0 \tif  M(x) doesn’t hold.\n\nA predicate M(x) is said to be undecidable if its characteristic function                                 CM isn’t computable.\n\nNote that: the following phrases are equal to decidable.\nM(x) is recursively decidable,\nM(x) has recursive decision problem,\nM(x) is solvable,\nM(x) is recursively solvable,\nM(x) is computable.\n\nAn algorithm that computes the characteristic function is called                                  a decision procedure for the predicate M(x)."
+  },
+  {
+    "number": 4,
+    "text": "Introduction\nAny predicate has three cases of decidability\ndecidable\n\n\n\nIn this example, we are asking the question “Is x even?”, and we expect a 1 which represents yes, and 0 for no. Since a definite answer is the resulting output, we say that the predicate is decidable.\npartially decidable\n\n\n\n\nIn this example, Not every predicate returns a definite answer, such as the question “‘Is the element z in the set W?”’, a convergent output may not be\nReturned.\nundecidable\n\n\n\n\nThe undecidable predicates that return no defined output. When its characteristic function is not computable."
+  },
+  {
+    "number": 5,
+    "text": "Partially decidable predicates\nA predicate M(x) is partially decidable if the characteristic function f given by\n\n\n\n         is partial computable.\n\n\npartially solvable, semi-computable, and recursively enumerable."
+  },
+  {
+    "number": 6,
+    "text": "Undecidable problems : Example 1\n“x  Wx” is undecidable \n\nWe define a characteristic function f such that\n\n\nsuppose that f is computable. We construct a non-computable function g(x) using the diagonalisation method such that\n\n\nwe will use contradiction\nSuppose g(x) is computable then, \n- Consider the case where g(x) = 0                             - consider the case where g(x) = undefined\n\n\n\n\n\nWe find that this is a contradiction.                            Also we find that this is a contradiction.\nSo g(x) is non-computable and also the characteristic function f(x) is non-computable.\nHence, the predicate                 is undecidable."
+  },
+  {
+    "number": 7,
+    "text": "Example 2\nThe Halting Problem\n\n\n\nProof : the same way\nWe define the characteristic function g(x, y) as\n\n\n\n\nThis is equivalent to"
+  },
+  {
+    "number": 8,
+    "text": "undecidability of the Zero Function"
+  },
+  {
+    "number": 9,
+    "text": "undecidability of the Zero Function, cont."
+  },
+  {
+    "number": 10,
+    "text": "\"x = y\" is undecidable"
+  },
+  {
+    "number": 11,
+    "text": "predicate M(x) is partially decidable if and only if there is a computable function g(x) such that M(x) iff  x  Domain(g)"
+  },
+  {
+    "number": 12,
+    "text": "predicate M(x) is partially decidable if and only if there is a decidable predicate R(x, y) such that M(x) holds iff  R(x, y) holds"
+  },
+  {
+    "number": 13,
+    "text": "predicate M(x) is partially decidable if and only if there is a decidable predicate R(x, y) such that M(x) holds iff  R(x, y) holds"
+  },
+  {
+    "number": 14,
+    "text": "Sturm theorem (decidability about zeros of polynomials)\nLet p(x) be a real polynomial, and let p0, p1, …, pr be the sequence of real polynomial given by \np0= 1\np1=p' (the derivative of p)\nfor 0< i< r , there is a polynomial qi such that pi+1 = piqi – pi - 1 with pi +1 0 and degree(pi +1)< degree(pi)\npr – 1 = pr qr \n \nA real number c denote by (c) the number of sign changes in the sequence p0(c), …, pr(c) (ignoring zeros)\n \nSuppose that a, b are real numbers that are not zeros of p(x) and a<b , Then the number of zeros of p(x) in the interval [a, b] is (a) –(b)  ."
+  }
+]

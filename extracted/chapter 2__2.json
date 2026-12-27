@@ -1,0 +1,58 @@
+[
+  {
+    "number": 1,
+    "text": "Computability theory\n(CS 6111)\nComputer Science Premaster\nBy"
+  },
+  {
+    "number": 2,
+    "text": "2\nGenerating Computable Functions"
+  },
+  {
+    "number": 3,
+    "text": "Basic functions\nThe following basic functions are computable:\na) the zero function 0   (  0(x) =0 for all x ) \nb) the successor function x + 1\nc) for each n ≥1 and 1≤ i ≤n. the projection function  given by      (x1, x2, …, xn) = xi .\nProve that they are computable :\na) 0: program Z(l)\nb) x+1:program S(1)\nc)       : program T(i, 1)."
+  },
+  {
+    "number": 4,
+    "text": "program standard form\nA program P = I1, I2 ,…, IS is in standard form if for every jump instruction J(m, n, q) in P we have q ≤ s+1\nconcatenation of programs\nLet P and Q be programs of lengths s, t respectively, in standard form. The join or concatenation of P and Q written PQ is the program I1, I2 ,…,IS, IS+1,…, IS+t where \n\tP = I1, I2 ,…, IS and \n\tQ = Is+1,…, IS+t \n\twith each jump J(m, n, q) replaced by J(m, n, s + q)."
+  },
+  {
+    "number": 5,
+    "text": "1) Substitution\nSubstitution: is a common way of manufacturing new functions from old is to substitute functions into other functions.\nSuppose that f(y1,…, yk) and g1(x), …, gk(x) are computable functions, where x=(x1, …, xn).\nThen the function h(x) given by  \n\n\nis computable"
+  },
+  {
+    "number": 6,
+    "text": "Substitution theorem proof"
+  },
+  {
+    "number": 7,
+    "text": "Substitution theorem proof"
+  },
+  {
+    "number": 8,
+    "text": "2) Recursion\nRecursion is a method of defining a function by specifying each of its values in terms of previously defined values, and possibly using other already defined functions.\n\n we can find the function h(x, y) by recursion as:\nh(x, 0) ≈ f(x)\nh(x, y + 1) ≈ g(x, y, h(x, y))\n\nThis recursion called primitive recursion."
+  },
+  {
+    "number": 9,
+    "text": "Recursion theorem proof"
+  },
+  {
+    "number": 10,
+    "text": "Theorem 4.5 :\u000bthe following functions are computable\nx × y, \nxy\ncut-off subtraction, \nmin(x, y), \nmax(x, y), \nrm(x, y)= remainder when y is divided by x,\nqt(x, y)= quotient when y is divided by x\nProof:  page 36 and 37\nxy"
+  },
+  {
+    "number": 11,
+    "text": "Algebra of decidability\nSuppose that M(x) and Q(x) are decidable predicates; then the following are also decidable.\n'not M(x) '\n'M(x) and Q(x)'\n'M(x) or Q(x)‘\nProof: Characteristic functions of these predicates are:\n'not M(x) ' : \n'M(x) and Q(x)' : CM(x)CQ(x)\n'M(x) or Q(x)' : max(CM(x), CQ(x))\nEach of these functions on the right is computable provided CM, CQ are, by substitution in functions from Theorem 4.5"
+  },
+  {
+    "number": 12,
+    "text": "3) Minimalisation\nMinimalisation. \n\nOne of the simple function-building operations of recursive function theory. If we are given a computable function f(x,y), then we posit another function g which computes the least value of y (a natural number) such that f(x,y) = 0. \n\nWe say that g is created from f by minimization. One way that g might work is to start from 0 and test every natural number in order, stopping at the first value which makes f(x,y) = 0. \n\ng(x) = the least y (μ) such that  f(x,y) = 0."
+  },
+  {
+    "number": 13,
+    "text": "Minimalisation Theorem proof"
+  },
+  {
+    "number": 14,
+    "text": "Quiz : Convert the following C++ code segments into equivalent URM code\na)  for( r = 0; r < n; r++) { for_body }\nb) if( x==y ){if_body} else {else_body}\nc) int i ; do{ do_body } while(i != n);"
+  }
+]

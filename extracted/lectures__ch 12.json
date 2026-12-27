@@ -1,0 +1,134 @@
+[
+  {
+    "number": 1,
+    "text": "Complexity of computation\nMansoura University\nFaculty of Computer Science and information Systems\nDepartment of Computer Science\n2020 - 2021\nComputer Science Premaster"
+  },
+  {
+    "number": 2,
+    "text": "Contents\nComplexity and complexity measures\nThe Speed-up theorem\nComplexity classes\nThe elementary functions"
+  },
+  {
+    "number": 3,
+    "text": "1. Complexity and complexity measures"
+  },
+  {
+    "number": 4,
+    "text": "Complexity and complexity measures\nin the real world of computing, the critical question about a function F is not Is F computable?, but rather Is F computable in practical terms? In other words, Is there a program for F that will compute f in the time (or space) we have available?"
+  },
+  {
+    "number": 5,
+    "text": "Complexity and complexity measures\nUsing the URM approach, we can measure the time taken to compute each value of a function F by a particular program, on the assumption that each step of a URM computation is performed in unit time. The time of computation thus defined is an example of a computational complexity measure that reflects the complexity or efficiency of the program being used."
+  },
+  {
+    "number": 6,
+    "text": "Complexity and complexity measures\nWith a notion of complexity of computation made precise, it is possible to pursue questions such as How intrinsically complex is a computable function ? and Is it possible to find a 'best' program for computing F ? The theory of computational complexity is a relatively new field of research; we shall present a small sample of results that have a bearing on the questions raised above"
+  },
+  {
+    "number": 7,
+    "text": "Time of computation ”Time complexity”"
+  },
+  {
+    "number": 8,
+    "text": "Time complexity"
+  },
+  {
+    "number": 9,
+    "text": "Time complexity"
+  },
+  {
+    "number": 10,
+    "text": "Time complexity"
+  },
+  {
+    "number": 11,
+    "text": "Time complexity computing"
+  },
+  {
+    "number": 12,
+    "text": "Other computational complexity measures"
+  },
+  {
+    "number": 13,
+    "text": "With the Turing machine approach there’re two natural complexity measures.\n (i) the number of steps needed to perform a Turing computation.\n(ii) the amount of tape used to perform a computation."
+  },
+  {
+    "number": 14,
+    "text": ""
+  },
+  {
+    "number": 15,
+    "text": "2. The Speed-up theorem"
+  },
+  {
+    "number": 16,
+    "text": "The speed-up theorem\nSuppose that P and Q are programs for computing a total function F, such that for any x\n\n\nWe would naturally say that Q is more than twice as fast as P. One instance of the Speed-up theorem tells us that there is a total function f with the following property: \nif P is any program for f, then there is another program for f that is more than twice as fast on almost all inputs. \nThus, in particular, there can be no best program ‘algorithm’ for computing f ."
+  },
+  {
+    "number": 17,
+    "text": "The speed-up theorem\nThe Speed-up theorem will give speed-up by any preassigned (computable) factor: the example above represents speed-up by a factor of 2, given by the computable function r(x) = 2x."
+  },
+  {
+    "number": 18,
+    "text": "The pseudo-speed-up theorem (Blum)"
+  },
+  {
+    "number": 19,
+    "text": "The speed-up theorem (blum)"
+  },
+  {
+    "number": 20,
+    "text": ""
+  },
+  {
+    "number": 21,
+    "text": "2. Complexity classes"
+  },
+  {
+    "number": 22,
+    "text": "Complexity classes\nComplexity classes are the heart of complexity theory which is a central topic in theoretical computer science. A complexity class contains a set of problems that take a similar range of space and time to solve, for example \"all problems solvable in polynomial time with respect to input size,\" \"all problems solvable with exponential space with respect to input size,\" and so on."
+  },
+  {
+    "number": 23,
+    "text": "P class\nP is widely recognized as a class of problems having an efficient solution or algorithm. So, if we have a problem that is in P, it means that We can compute a solution to this problem in an efficient manner. For example, if we have a computer, we can write down an algorithm or a code for this problem. That will produce an answer in a reasonable amount of time quit quickly.\nFor example, matrix multiplication or finding the minimum element in the array."
+  },
+  {
+    "number": 24,
+    "text": "NP\tclass\nNp is widely recognized as a class of problems for which it might to be difficult to come up with the solution. So, we do not know how complex it is. I mean whatever knowledge that we have it doesn’t seem lightly that a solution can be computed. But if somebody gives us a solution, we can verify it efficiently.\nSo, NP is the class of problems whose solution can be verified in an efficient manner.\nFor example, Sudoku"
+  },
+  {
+    "number": 25,
+    "text": "The gap theorem (Borodin)\nLet r be a total computable function such that r(x) >= x. Then there is a total computable function b such that"
+  },
+  {
+    "number": 26,
+    "text": "4. The elementary functions"
+  },
+  {
+    "number": 27,
+    "text": "The elementary functions\nIn this final section we introduce the class of elementary functions as an example of a class of computable functions that can be characterized very neatly in terms of the complexity classes corresponding to time of computation. The elementary functions form a natural and extensive subclass of the primitive recursive functions, as we shall see. They have been studied in some depth, and are of interest in their own right, quite apart from complexity theory."
+  },
+  {
+    "number": 28,
+    "text": "The elementary functions"
+  },
+  {
+    "number": 29,
+    "text": "Roughly speaking      is the class of functions that can be obtained by iteration of the operations of ordinary arithmetic. It is clear that elementary functions are computable."
+  },
+  {
+    "number": 30,
+    "text": "Elementary functions and predicates :"
+  },
+  {
+    "number": 31,
+    "text": ""
+  },
+  {
+    "number": 32,
+    "text": ""
+  },
+  {
+    "number": 33,
+    "text": "Thanks 🌷"
+  }
+]
