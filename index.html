@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computability Study Platform</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-mark">CT</div>
+      <div><strong>Computability</strong><span>Study Platform</span></div>
+    </div>
+    <nav id="mainNav">
+      <button data-view="dashboard" class="nav-item active"><span>⌂</span> Dashboard</button>
+      <button data-view="lectures" class="nav-item"><span>▤</span> Lectures</button>
+      <button data-view="questions" class="nav-item"><span>◉</span> Question Bank</button>
+      <button data-view="exams" class="nav-item"><span>✓</span> Final Exams</button>
+      <button data-view="practice" class="nav-item"><span>▶</span> Practice</button>
+      <button data-view="performance" class="nav-item"><span>◔</span> Performance</button>
+      <button data-view="coverage" class="nav-item"><span>i</span> Coverage Report</button>
+    </nav>
+    <button class="theme-toggle" id="themeToggle">◐ <span>Dark mode</span></button>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <button class="menu-button" id="menuButton" aria-label="Open navigation">☰</button>
+      <label class="global-search">
+        <span>⌕</span>
+        <input id="globalSearch" type="search" placeholder="Search questions, topics, lectures…">
+      </label>
+      <div class="header-progress" id="headerProgress"></div>
+    </header>
+    <div id="app" class="content"></div>
+  </main>
+  <div id="toast" class="toast"></div>
+  <script src="data/lectureData.js"></script>
+  <script src="data/questionData.js"></script>
+  <script src="data/coverageData.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
