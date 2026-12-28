@@ -4,6 +4,14 @@ A browser-based study platform for reviewing Computability Theory course materia
 
 The website combines the provided lectures, question bank, and final-exam files in one interface. It is designed for local study and static hosting; no backend or account is required.
 
+## Created by
+
+**Amera Mahmoud**
+
+- [LinkedIn](https://www.linkedin.com/in/amera-elbassal-50b984272?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
+- [GitHub](https://github.com/Ameramahmoud22)
+- [Portfolio](https://ameramahmoud22.github.io/amera_portfilio/)
+
 ## What the website provides
 
 ### Lecture revision
